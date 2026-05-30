@@ -3802,6 +3802,7 @@ public class CropClass
                 N2N = N2ON * soilN2Factor;
                 N2Nemission += N2N;
                 mineralNavailable += manureTAN[i] - (N2ON + N2N);
+                
             }
             if (N2ON < 0.0)
                 Console.WriteLine();

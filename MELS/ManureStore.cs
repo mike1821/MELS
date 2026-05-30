@@ -17,6 +17,7 @@ public class manureStore
     double meanTemp;
     double MCF; //needs to be AEZ specific
     //MELS-2023
+    double avgNumberofAnimal;
     double AWMS;
     double Bo;
     double EFStoreNH3;
@@ -134,6 +135,12 @@ public class manureStore
     /*!
      \return a double value.
     */
+    public double GetAnimals()
+    {
+        double retval = 0;
+        retval = theLiveStock.GetAvgNumberOfAnimal();
+        return retval;
+    }
     public double GetManureN()
     {
         double retVal = 0;
@@ -238,6 +245,7 @@ public class manureStore
         ohmTAN = manureParamFile.getItemDouble("Value");
         manureParamFile.PathNames[manureParamFile.PathNames.Count - 1] = "MCF";
         MCF = manureParamFile.getItemDouble("Value");
+        manureParamFile.PathNames[manureParamFile.PathNames.Count - 1] = "Bo";
         Bo = manureParamFile.getItemDouble("Value");
         //MELS-2023
         if(GlobalVars.Instance.GetLocation() == "East"){
@@ -403,14 +411,14 @@ public class manureStore
         GlobalVars.Instance.theManureExchange.AddToManureExchange(manureToManureExchange);
     }
     //! A normal member. Do Manurestore.
-    public void DoManurestore(double VS)
+    public void DoManurestore(double VS, double percentage = 1)
     {
         supplementaryC = 0;
         supplementaryN = 0;
         double temp = theManure.GetnonDegC() + theManure.GetdegC() +theManure.GetTAN() + theManure.GetorganicN();
         if (temp > 0.0)
         {
-            Bo = theManure.GetBo();
+            //Bo = theManure.GetBo();
             if (supplementaryFeedstock.Count > 0)
             {
                 double degSupplC = 0;
@@ -439,22 +447,22 @@ public class manureStore
                 if (cumSupplDM > 0)
                 {
                     double aveSupplBo = cumBo / cumSupplDM;
-                    Bo = (manureDM * Bo + cumSupplDM * aveSupplBo) / (manureDM + cumSupplDM);
+                    //Bo = (manureDM * Bo + cumSupplDM * aveSupplBo) / (manureDM + cumSupplDM);
                 }
-                theManure.SetBo(Bo);
+                //theManure.SetBo(Bo);
                 theManure.SetdegC(theManure.GetdegC() + degSupplC);
                 theManure.SetnonDegC(theManure.GetnonDegC() + nondegSupplC);
                 theManure.SetlabileOrganicN(theManure.GetlabileOrganicN() + supplementaryN);
             }
-            DoCarbon(VS);
-            DoNitrogen();
+            DoCarbon(VS, percentage);
+            DoNitrogen(percentage);
             CheckManureStoreNBalance();
             UpdateManureExchange();
             temp = theManure.GetnonDegC() + theManure.GetdegC();
         }
     }
     //! A normal member. Do Carbon.
-    public void DoCarbon(double VS)
+    public void DoCarbon(double VS, double percentage = 1)
     {
         Cinput = GetManureC();
         double tor = GlobalVars.Instance.gettor();
@@ -483,49 +491,64 @@ public class manureStore
                     }
                     if (GlobalVars.Instance.getcurrentInventorySystem() == 1 && AWMS!=0)
                     {
-                        if (theManure.GetisSolid())
-                        {
-                            if (aveTemperature < 14.5)
-                                MCF = 0.02;
-                            if ((aveTemperature >= 14.5) && (aveTemperature < 25.5))
-                                MCF = 0.04;
-                            if (aveTemperature >= 25.5)
-                                MCF = 0.05;
-                        }
-                        else
-                        {
-                            if (isCovered)
-                                MCF = Math.Exp(0.0896159864767708 * aveTemperature - 3.1458426322101);
-                            else
-                                MCF = Math.Exp(0.088371620269402 * aveTemperature - 2.64281541545576);
-                        }
+                        //if (theManure.GetisSolid())
+                        //{
+                        //    if (aveTemperature < 14.5)
+                        //        MCF = 0.02;
+                        //    if ((aveTemperature >= 14.5) && (aveTemperature < 25.5))
+                        //        MCF = 0.04;
+                        //    if (aveTemperature >= 25.5)
+                        //        MCF = 0.05;
+                        //}
+                        //else
+                        //{
+                        //    if (isCovered)
+                        //        MCF = Math.Exp(0.0896159864767708 * aveTemperature - 3.1458426322101);
+                        //    else
+                        //        MCF = Math.Exp(0.088371620269402 * aveTemperature - 2.64281541545576);
+                        //}
                     }
                 }
 
-                if(AWMS!=0)
-                {
-                    Bo = theManure.GetBo();
-                }
-                else
-                {
+               // if(AWMS!=0)
+                //{
+                   //// Bo = theManure.GetBo();
+                //}
+                //else
+               // {
                     
-                }
-                // CCH4ST = (1 / GlobalVars.Instance.getalpha()) * (theManure.GetdegC() + theManure.GetnonDegC() + theManure.GethumicC()) * (Bo * 0.67 * MCF);//1.46
+                //}
+                //CCH4ST = (1 / GlobalVars.Instance.getalpha()) * (theManure.GetdegC() + theManure.GetnonDegC() + theManure.GethumicC()) * (0.41 * 0.67 * 0.45);//1.46
+                //CCH4ST = (theManure.GetdegC() + theManure.GetnonDegC() + theManure.GethumicC() / GlobalVars.Instance.getalpha()) * (0.41 * 0.67 * 0.45 * 0.75);//1.46
                 // double fT=Math.Exp(((-1.22*100000)/rgas)*((1/(meanTemp + GlobalVars.absoluteTemp))-(1/(15.0 + GlobalVars.absoluteTemp))));
-                // double km = 0.39;
+                double km = 0.39;
 
                 // In order to use MCF from ManureStorage "InventorySystem" parameter must be 0 in farm file. 
                 // We also need to adjust Cdegradation below by checking fertMan.xml file (selected fertiliser)
                 // MELS-2023
-                // CCH4ST = MCF * VS * Bo * 0.67 * 12 / 16;
-                //double VS = (theManure.GetdegC() + theManure.GetnonDegC() + theManure.GethumicC()) / GlobalVars.Instance.getalpha();
-                
-                CCH4ST = (VS)*(Bo*0.67*MCF*AWMS)*365; //use calculated value from new function
+                //double VSOld = (theManure.GetdegC() + theManure.GetnonDegC() + theManure.GethumicC()) / GlobalVars.Instance.getalpha();
+                //GlobalVars.Instance.writeSummaryExcel("VS Old value", " kg ", VSOld);
+                GlobalVars.Instance.writeSummaryExcel("theManure.GetdegC", " Kg ", theManure.GetdegC());
+                GlobalVars.Instance.writeSummaryExcel("theManure.GetnondegC", " kg ", theManure.GetnonDegC());
+                GlobalVars.Instance.writeSummaryExcel("theManure.GethumicC", " kg ", theManure.GethumicC());
+                GlobalVars.Instance.writeSummaryExcel("Concentration of carbon in organic matter", " none ", GlobalVars.Instance.getalpha());
+                //CCH4ST = (0.41* VSOld * 0.45 * 0.67 * 12 / 16);
+                //GlobalVars.Instance.writeSummaryExcel("CCH4STold", " Kg ", CCH4ST);
+
+                Console.WriteLine("VS: " + VS + ", Bo: " + Bo + ", MCF: " + MCF + ", AWMS: " + AWMS);
+                CCH4ST =((VS)*(Bo *0.67* MCF) * 12 / 16) * percentage; //use calculated value from new function
+
+                GlobalVars.Instance.writeSummaryExcel("CCH4STnew", " Kg ", CCH4ST);
+                GlobalVars.Instance.writeSummaryExcel("VSnew", " Kg ", VS);
+                GlobalVars.Instance.writeSummaryExcel("MCF", " Kg ", MCF);
+                GlobalVars.Instance.writeSummaryExcel("Bo", " Kg ", Bo);
+
+
                 CCO2ST = (CCH4ST * (1 - tor)) / tor;
 
                 double biogasC = CCH4ST + CCO2ST;
                 Cdegradation = biogasC / (1 - GlobalVars.Instance.getHumification_const());
-                if (Cdegradation > theManure.GetdegC())
+                if (Cdegradation < theManure.GetdegC())
                 {
                     if (Cdegradation > (theManure.GetdegC() + theManure.GetnonDegC()))
                     {
@@ -555,7 +578,7 @@ public class manureStore
         CheckManureStoreCBalance();
     }
     //! A normal member. Do Nitrogen.
-    public void DoNitrogen()
+    public void DoNitrogen(double percentage)
     {
         NTanInstore = theManure.GetTAN();
         NlabileOrgInstore = theManure.GetlabileOrganicN();
@@ -614,10 +637,11 @@ public class manureStore
         switch (GlobalVars.Instance.getcurrentInventorySystem())
         {
             case 1:
-                totalNstoreN20 = EFStoreN20 * (NTanInstore + NlabileOrgInstore); //1.64 - not quite..
+                totalNstoreN20 = EFStoreN20 * (NTanInstore + NlabileOrgInstore) * percentage; //1.64 - not quite..
                 totalNstoreN2 = Lambda * totalNstoreN20;//1.66
-                totalNstoreNH3 = EFStoreNH3 * (NTanInstore + newTAN);//1.65 - not quite..
-                NrunoffTan = NTanInstore * ohmTAN;
+                Console.WriteLine($"{Getname()} - NTanInstore={NTanInstore}, newTan={newTAN}");
+                totalNstoreNH3 = EFStoreNH3 * (NTanInstore + newTAN) * percentage;//1.65 - not quite..
+                NrunoffTan = NTanInstore * ohmTAN * percentage;
                 NTanOutstore = NTanInstore + totalOrgNdegradation - (totalNstoreN20 + totalNstoreN2 + totalNstoreNH3 + NrunoffTan + newNHUM);
                 break;
             case 2:
@@ -648,6 +672,7 @@ public class manureStore
                 totalNstoreN20 = NTANLost * EFStoreN20 / (ohmTAN + EFStoreN2 + EFStoreN20 + EFStoreNH3);
                 break;
         }
+
         theManure.SethumicN(NhumicOutstore);
         theManure.SetlabileOrganicN(NlabileOrgOutStore);
         theManure.SetTAN(NTanOutstore);

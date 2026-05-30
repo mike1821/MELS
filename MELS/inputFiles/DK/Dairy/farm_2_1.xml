@@ -8,7 +8,7 @@
     <FarmOwnerZipCode />
     <FarmOwnerTown />
     <FarmDescription />
-    <AgroEcologicalZone>2</AgroEcologicalZone>
+    <AgroEcologicalZone>16</AgroEcologicalZone>
     <GeographicalZone>East</GeographicalZone>
     <FarmType>3</FarmType>
     <FarmTypeDescription>Case2</FarmTypeDescription>
@@ -44,11 +44,11 @@
           <Manure_applied>
             <Identity>1</Identity>
             <StorageType>1</StorageType>
-            <Name>Cattle slurry</Name>
+            <Name>Cattle deep litter, without cover</Name>
             <DeliveryID>1</DeliveryID>
             <Unit>kg N/ha</Unit>
-            <Value>3298.37</Value>
-            <N_Loss>72.56414</N_Loss>
+            <Value>26</Value>
+            <N_Loss>8.58</N_Loss>
             <Type>1</Type>
             <Kg_N_Utilized>0</Kg_N_Utilized>
             <Month_applied>4</Month_applied>
@@ -57,7 +57,7 @@
             <FieldPlanRotationID>1</FieldPlanRotationID>
             <MFId>0</MFId>
             <Applic_technique_Manure>
-              <NameS>Injection</NameS>
+              <NameS>Broadspread</NameS>
               <NameI>1</NameI>
               <RotationID>1</RotationID>
               <FieldPlanRotationID>1</FieldPlanRotationID>
@@ -71,8 +71,8 @@
             <Name>Cattle liquid fraction</Name>
             <DeliveryID>1</DeliveryID>
             <Unit>kg N/ha</Unit>
-            <Value>5497.28</Value>
-            <N_Loss>120.94016</N_Loss>
+            <Value>43.3</Value>
+            <N_Loss>14.3</N_Loss>
             <Type>1</Type>
             <Kg_N_Utilized>0</Kg_N_Utilized>
             <Month_applied>4</Month_applied>
@@ -81,7 +81,7 @@
             <FieldPlanRotationID>1</FieldPlanRotationID>
             <MFId>0</MFId>
             <Applic_technique_Manure>
-              <NameS>Injection</NameS>
+              <NameS>Broadspread</NameS>
               <NameI>1</NameI>
               <RotationID>1</RotationID>
               <FieldPlanRotationID>1</FieldPlanRotationID>
@@ -128,14 +128,14 @@
             <FieldPlanRotationID>1</FieldPlanRotationID>
             <Grazed>false</Grazed>
             <Expected_yield>
-              <Value>65000</Value>
+              <Value>6500</Value>
               <Unit>kg DM/ha</Unit>
               <RotationID>1</RotationID>
               <FieldPlanRotationID>1</FieldPlanRotationID>
               <FeedstuffID>204</FeedstuffID>
             </Expected_yield>
             <Potential_yield>
-              <Value>65000</Value>
+              <Value>6500</Value>
               <Unit>kg DM/ha</Unit>
               <RotationID>1</RotationID>
               <FieldPlanRotationID>1</FieldPlanRotationID>
@@ -422,7 +422,7 @@
             <FieldPlanRotationID>1</FieldPlanRotationID>
             <MFId>0</MFId>
             <Applic_technique_Manure>
-              <NameS>Injection</NameS>
+              <NameS>Broadspread</NameS>
               <NameI>1</NameI>
               <RotationID>1</RotationID>
               <FieldPlanRotationID>1</FieldPlanRotationID>
@@ -487,11 +487,11 @@
           <Manure_applied>
             <Identity>1</Identity>
             <StorageType>1</StorageType>
-            <Name>Cattle slurry</Name>
+            <Name>Cattle deep litter, without cover</Name>
             <DeliveryID>1</DeliveryID>
             <Unit>kg N/ha</Unit>
-            <Value>549.73</Value>
-            <N_Loss>7.56414</N_Loss>
+            <Value>195</Value>
+            <N_Loss>4.29</N_Loss>
             <Type>1</Type>
             <Kg_N_Utilized>0</Kg_N_Utilized>
             <Month_applied>4</Month_applied>
@@ -877,7 +877,7 @@
         <Species_group>1</Species_group>
         <LivestockType>1</LivestockType>
         <NameOfAnimals>Holstein types - dairy</NameOfAnimals>
-        <NumberOfAnimals>48.00</NumberOfAnimals>
+        <NumberOfAnimals>50.00</NumberOfAnimals>
         <avgProductionMilk>8500</avgProductionMilk>
         <avgProductionMeat>0</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
@@ -962,7 +962,7 @@
         <Species_group>1</Species_group>
         <LivestockType>2</LivestockType>
         <NameOfAnimals>Holstein types - heifers</NameOfAnimals>
-        <NumberOfAnimals>8.00</NumberOfAnimals>
+        <NumberOfAnimals>4.00</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>8500</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
@@ -994,7 +994,7 @@
           <Identity>13</Identity>
           <FeedCode>593</FeedCode>
           <Name>Maize - silage, middle fodder index</Name>
-          <Amount>1.947</Amount>
+          <Amount>2.19</Amount>
           <Grazed>false</Grazed>
           <LivestockType>1</LivestockType>
           <Species_group>1</Species_group>
@@ -1005,7 +1005,7 @@
           <Identity>176</Identity>
           <FeedCode>665</FeedCode>
           <Name>Grass hay</Name>
-          <Amount>1.205</Amount>
+          <Amount>0.91</Amount>
           <Grazed>false</Grazed>
           <LivestockType>1</LivestockType>
           <Species_group>1</Species_group>
@@ -1036,50 +1036,39 @@
         <Species_group>1</Species_group>
         <LivestockType>2</LivestockType>
         <NameOfAnimals>Holstein types - heifers</NameOfAnimals>
-        <NumberOfAnimals>20.00</NumberOfAnimals>
+        <NumberOfAnimals>19.2</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>8500</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
         <ScenarioID>1</ScenarioID>
-        <HerdID>3</HerdID>
+        <HerdID>2</HerdID>
         <itemFed>
-          <Identity>1</Identity>
-          <FeedCode>930</FeedCode>
-          <Name>DDGS (Corn and Wheat)</Name>
-          <Amount>0.449</Amount>
-          <Grazed>false</Grazed>
-          <LivestockType>2</LivestockType>
-          <Species_group>1</Species_group>
-          <HerdID>3</HerdID>
-          <Unit>kg DM/day</Unit>
-        </itemFed>
-        <itemFed>
-          <Identity>5</Identity>
+          <Identity>4</Identity>
           <FeedCode>361</FeedCode>
           <Name>Sugar beet</Name>
           <Amount>0.444</Amount>
           <Grazed>false</Grazed>
           <LivestockType>2</LivestockType>
           <Species_group>1</Species_group>
-          <HerdID>3</HerdID>
+          <HerdID>2</HerdID>
           <Unit>kg DM/day</Unit>
         </itemFed>
         <itemFed>
-          <Identity>11</Identity>
-          <FeedCode>593</FeedCode>
-          <Name>Maize - silage, middle fodder index</Name>
-          <Amount>4.95</Amount>
+          <Identity>9</Identity>
+          <FeedCode>930</FeedCode>
+          <Name>DDGS (Corn and Wheat)</Name>
+          <Amount>0.449</Amount>
           <Grazed>false</Grazed>
           <LivestockType>2</LivestockType>
           <Species_group>1</Species_group>
-          <HerdID>3</HerdID>
+          <HerdID>2</HerdID>
           <Unit>kg DM/day</Unit>
         </itemFed>
         <itemFed>
-          <Identity>176</Identity>
-          <FeedCode>665</FeedCode>
-          <Name>Grass hay</Name>
-          <Amount>0.788</Amount>
+          <Identity>13</Identity>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
+          <Amount>4.95</Amount>
           <Grazed>false</Grazed>
           <LivestockType>1</LivestockType>
           <Species_group>1</Species_group>
@@ -1087,19 +1076,19 @@
           <Unit>kg DM/day</Unit>
         </itemFed>
         <Housing>
-          <Identity>3</Identity>
+          <Identity>2</Identity>
           <HousingType>6</HousingType>
           <NameOfHousing>Deep litter</NameOfHousing>
           <LivestockType>2</LivestockType>
           <Species_group>1</Species_group>
           <PropTime>1</PropTime>
-          <HerdID>3</HerdID>
+          <HerdID>2</HerdID>
           <ManureRecipient>
             <Identity>5</Identity>
             <StorageType>3</StorageType>
             <StorageName>Dunghill without cover</StorageName>
             <Stable>6</Stable>
-            <HerdID>3</HerdID>
+            <HerdID>2</HerdID>
             <LivestockType>2</LivestockType>
             <Species_group>1</Species_group>
           </ManureRecipient>
@@ -1110,50 +1099,50 @@
         <Species_group>1</Species_group>
         <LivestockType>2</LivestockType>
         <NameOfAnimals>Holstein types - heifers</NameOfAnimals>
-        <NumberOfAnimals>10.00</NumberOfAnimals>
+        <NumberOfAnimals>19.00</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>8500</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
         <ScenarioID>1</ScenarioID>
-        <HerdID>4</HerdID>
+        <HerdID>2</HerdID>
         <itemFed>
-          <Identity>6</Identity>
+          <Identity>4</Identity>
           <FeedCode>361</FeedCode>
           <Name>Sugar beet</Name>
           <Amount>0.444</Amount>
           <Grazed>false</Grazed>
           <LivestockType>2</LivestockType>
           <Species_group>1</Species_group>
-          <HerdID>4</HerdID>
+          <HerdID>2</HerdID>
           <Unit>kg DM/day</Unit>
         </itemFed>
         <itemFed>
-          <Identity>12</Identity>
-          <FeedCode>593</FeedCode>
-          <Name>Maize - silage, middle fodder index</Name>
-          <Amount>0.49712</Amount>
-          <Grazed>false</Grazed>
-          <LivestockType>2</LivestockType>
-          <Species_group>1</Species_group>
-          <HerdID>4</HerdID>
-          <Unit>kg DM/day</Unit>
-        </itemFed>
-        <itemFed>
-          <Identity>16</Identity>
+          <Identity>9</Identity>
           <FeedCode>930</FeedCode>
           <Name>DDGS (Corn and Wheat)</Name>
-          <Amount>0.449</Amount>
+          <Amount>0.89</Amount>
           <Grazed>false</Grazed>
           <LivestockType>2</LivestockType>
           <Species_group>1</Species_group>
-          <HerdID>4</HerdID>
+          <HerdID>2</HerdID>
           <Unit>kg DM/day</Unit>
         </itemFed>
         <itemFed>
-          <Identity>177</Identity>
+          <Identity>13</Identity>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
+          <Amount>1.32</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>176</Identity>
           <FeedCode>665</FeedCode>
           <Name>Grass hay</Name>
-          <Amount>0.3077</Amount>
+          <Amount>0.86</Amount>
           <Grazed>false</Grazed>
           <LivestockType>1</LivestockType>
           <Species_group>1</Species_group>
@@ -1161,19 +1150,19 @@
           <Unit>kg DM/day</Unit>
         </itemFed>
         <Housing>
-          <Identity>4</Identity>
+          <Identity>2</Identity>
           <HousingType>6</HousingType>
           <NameOfHousing>Deep litter</NameOfHousing>
           <LivestockType>2</LivestockType>
           <Species_group>1</Species_group>
           <PropTime>1</PropTime>
-          <HerdID>4</HerdID>
+          <HerdID>2</HerdID>
           <ManureRecipient>
             <Identity>6</Identity>
             <StorageType>3</StorageType>
             <StorageName>Dunghill without cover</StorageName>
             <Stable>6</Stable>
-            <HerdID>4</HerdID>
+            <HerdID>2</HerdID>
             <LivestockType>2</LivestockType>
             <Species_group>1</Species_group>
           </ManureRecipient>
@@ -1184,7 +1173,7 @@
         <Species_group>1</Species_group>
         <LivestockType>19</LivestockType>
         <NameOfAnimals>Holstein - calves</NameOfAnimals>
-        <NumberOfAnimals>20.00</NumberOfAnimals>
+        <NumberOfAnimals>6.7</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>8500</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
@@ -1221,47 +1210,6 @@
           <LivestockType>1</LivestockType>
           <Species_group>1</Species_group>
           <HerdID>1</HerdID>
-          <Unit>kg DM/day</Unit>
-        </itemFed>
-        <Housing>
-          <Identity>5</Identity>
-          <HousingType>6</HousingType>
-          <NameOfHousing>Deep litter</NameOfHousing>
-          <LivestockType>3</LivestockType>
-          <Species_group>1</Species_group>
-          <PropTime>1</PropTime>
-          <HerdID>5</HerdID>
-          <ManureRecipient>
-            <Identity>7</Identity>
-            <StorageType>3</StorageType>
-            <StorageName>Dunghill without cover</StorageName>
-            <Stable>6</Stable>
-            <HerdID>5</HerdID>
-            <LivestockType>3</LivestockType>
-            <Species_group>1</Species_group>
-          </ManureRecipient>
-        </Housing>
-      </Livestock>
-      <Livestock>
-        <Identity>6</Identity>
-        <Species_group>1</Species_group>
-        <LivestockType>19</LivestockType>
-        <NameOfAnimals>Holstein - calves</NameOfAnimals>
-        <NumberOfAnimals>40.00</NumberOfAnimals>
-        <avgProductionMilk>0</avgProductionMilk>
-        <avgProductionMeat>8500</avgProductionMeat>
-        <ProductionLevel3>0</ProductionLevel3>
-        <ScenarioID>1</ScenarioID>
-        <HerdID>5</HerdID>
-        <itemFed>
-          <Identity>7</Identity>
-          <FeedCode>308</FeedCode>
-          <Name>Full-cream milk, large breeds</Name>
-          <Amount>2.6</Amount>
-          <Grazed>false</Grazed>
-          <LivestockType>3</LivestockType>
-          <Species_group>1</Species_group>
-          <HerdID>5</HerdID>
           <Unit>kg DM/day</Unit>
         </itemFed>
         <Housing>

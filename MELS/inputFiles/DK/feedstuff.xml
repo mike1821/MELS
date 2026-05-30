@@ -1807,20 +1807,20 @@
     <Main>
       <Value color="green">true</Value>
       <Unit>none</Unit>
-      <Description>Is true if this item is the main product of the crop</Description>
-    </Main>
+      <Description></Description>
+      </Main>
     <Fibre_concentration>
       <Value color="green">0.023</Value>
       <Unit>kg/kgDM</Unit>
       <Description>The concentration of lignin (=acid detergent fibre)</Description>
     </Fibre_concentration>
     <NDF_concentration>
-      <Value color="green">0.115</Value>
+      <Value color="green">0.122</Value>
       <Unit>kg/kgDM</Unit>
       <Description>Concentration of neutral detergent fibre</Description>
     </NDF_concentration>
     <CrudeProtein_concentration>
-      <Value color="green">0.090001</Value>
+      <Value color="green">0.094</Value>
       <Unit>kg/kgDM</Unit>
       <Description>Concentration of crude protein (= 6.25 times nitrogen concentration)</Description>
     </CrudeProtein_concentration>
@@ -2655,7 +2655,7 @@
       <Description>The concentration of lignin (=acid detergent fibre)</Description>
     </Fibre_concentration>
     <NDF_concentration>
-      <Value color="green">-1</Value>
+      <Value color="green">0.217</Value>
       <Unit>kg/kgDM</Unit>
       <Description>Concentration of neutral detergent fibre</Description>
     </NDF_concentration>
@@ -3435,7 +3435,7 @@
       <Description>The concentration of lignin (=acid detergent fibre)</Description>
     </Fibre_concentration>
     <NDF_concentration>
-      <Value color="green">-1</Value>
+      <Value color="green">0.45</Value>
       <Unit>kg/kgDM</Unit>
       <Description>Concentration of neutral detergent fibre</Description>
     </NDF_concentration>
@@ -18073,7 +18073,7 @@
       <Description>Is true if this item is the main product of the crop</Description>
     </Main>
     <Fibre_concentration>
-      <Value color="green">10</Value>
+      <Value color="green">0.10</Value>
       <Unit>kg/kgDM</Unit>
       <Description>The concentration of lignin (=acid detergent fibre)</Description>
     </Fibre_concentration>
@@ -18083,12 +18083,12 @@
       <Description>Concentration of nitrogen-free extract (=sugar and starch)</Description>
     </NDF_concentration>
     <CrudeProtein_concentration>
-      <Value color="green">30</Value>
+      <Value color="green">0.30</Value>
       <Unit>kg/kgDM</Unit>
       <Description>Concentration of crude protein (= 6.25 times nitrogen concentration)</Description>
     </CrudeProtein_concentration>
     <Fat_concentration>
-      <Value color="green">10</Value>
+      <Value color="green">0.10</Value>
       <Unit>kg/kgDM</Unit>
       <Description>Concentration of fat</Description>
     </Fat_concentration>
@@ -18179,6 +18179,126 @@
     </Bedding_material>
     <processStorageLoss>
       <Value color="green">0</Value>
+      <Unit>-</Unit>
+      <Description>Proportion of DM, C and N lost during processing or storage</Description>
+    </processStorageLoss>
+   </feedItem>
+   <feedItem>
+    <Identity>339</Identity>
+    <FeedCode color="red">339</FeedCode>
+    <Name color="green">Maize Grain</Name>
+    <Main>
+      <Value color="green">true</Value>
+      <Unit>none</Unit>
+      <Description> Is true if this item is the main product of the crop </Description>
+    </Main>
+    <Fibre_concentration>
+      <Value color="green">0.025</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>The concentration of lignin (=acid detergent fibre)</Description>
+    </Fibre_concentration>
+    <NDF_concentration>
+      <Value color="green">0.122</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of neutral detergent fibre</Description>
+    </NDF_concentration>
+    <CrudeProtein_concentration>
+      <Value color="green">0.094</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of crude protein (= 6.25 times nitrogen concentration)</Description>
+    </CrudeProtein_concentration>
+    <Fat_concentration>
+      <Value color="green">0.041</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of fat</Description>
+    </Fat_concentration>
+    <Energy_concentration>
+      <Value color="green">18.7</Value>
+      <Unit>MJ/kgDM</Unit>
+      <Description>Concentration of digestible energy</Description>
+    </Energy_concentration>
+    <Ash_concentration>
+      <Value color="green">0.014</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of ash</Description>
+    </Ash_concentration>
+    <Nitrate_concentration>
+      <Value color="green">0</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Nitrate concentration</Description>
+    </Nitrate_concentration>
+    <DMDigestibility>
+      <Value color="green">0.885</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Dry matter digestibility</Description>
+    </DMDigestibility>
+    <Bedding_material>
+      <Value color="green">false</Value>
+      <Unit>Boolean</Unit>
+      <Description>Is true if this item can be used as bedding</Description>
+    </Bedding_material>
+    <processStorageLoss>
+      <Value color="green">0.0</Value>
+      <Unit>-</Unit>
+      <Description>Proportion of DM, C and N lost during processing or storage</Description>
+    </processStorageLoss>
+   </feedItem>
+   <feedItem>
+    <Identity>340</Identity>
+    <FeedCode color="red">340</FeedCode>
+    <Name color="green">Barley Grain</Name>
+    <Main>
+      <Value color="green">true</Value>
+      <Unit>none</Unit>
+      <Description> Is true if this item is the main product of the crop </Description>
+    </Main>
+    <Fibre_concentration>
+      <Value color="green">0.052</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>The concentration of lignin (=acid detergent fibre)</Description>
+    </Fibre_concentration>
+    <NDF_concentration>
+      <Value color="green">0.217</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of neutral detergent fibre</Description>
+    </NDF_concentration>
+    <CrudeProtein_concentration>
+      <Value color="green">0.118</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of crude protein (= 6.25 times nitrogen concentration)</Description>
+    </CrudeProtein_concentration>
+    <Fat_concentration>
+      <Value color="green">0.02</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of fat</Description>
+    </Fat_concentration>
+    <Energy_concentration>
+      <Value color="green">18.4</Value>
+      <Unit>MJ/kgDM</Unit>
+      <Description>Concentration of digestible energy</Description>
+    </Energy_concentration>
+    <Ash_concentration>
+      <Value color="green">0.026</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Concentration of ash</Description>
+    </Ash_concentration>
+    <Nitrate_concentration>
+      <Value color="green">0</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Nitrate concentration</Description>
+    </Nitrate_concentration>
+    <DMDigestibility>
+      <Value color="green">0.865</Value>
+      <Unit>kg/kgDM</Unit>
+      <Description>Dry matter digestibility</Description>
+    </DMDigestibility>
+    <Bedding_material>
+      <Value color="green">false</Value>
+      <Unit>Boolean</Unit>
+      <Description>Is true if this item can be used as bedding</Description>
+    </Bedding_material>
+    <processStorageLoss>
+      <Value color="green">0.0</Value>
       <Unit>-</Unit>
       <Description>Proportion of DM, C and N lost during processing or storage</Description>
     </processStorageLoss>

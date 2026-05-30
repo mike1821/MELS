@@ -1,0 +1,221 @@
+endWeight	 endWeight 	130
+startWeight	startWeight 	110
+duration	duration 	365
+endWeightWeaners	 endWeightWeaners 	0.85
+numberWeaners	numberWeaners 	32.16
+duration	duration 	365
+ avgProductionMeat	 avgProductionMeat 	0.1296876712328767
+endWeight	 endWeight 	110
+startWeight	startWeight 	30
+duration	duration 	120
+endWeightWeaners	 endWeightWeaners 	0
+numberWeaners	numberWeaners 	0
+duration	duration 	120
+ avgProductionMeat	 avgProductionMeat 	0.6666666666666666
+endWeight	 endWeight 	30
+startWeight	startWeight 	0.85
+duration	duration 	70
+endWeightWeaners	 endWeightWeaners 	0
+numberWeaners	numberWeaners 	0
+duration	duration 	70
+ avgProductionMeat	 avgProductionMeat 	0.4164285714285714
+EntericFERM	 ENTERIC FERM 	0.001
+Carbon of methane	 none 	1.125
+EntericFERM	 ENTERIC FERM 	0.001
+Enteric methane	 none 	1.5
+grossEnergyIntake	 kg 	42964.51499999999
+ash_conc	 kg 	0.06894943887147337
+CALCULATE	 VS 	143778.40324575247
+EntericFERM	 ENTERIC FERM 	0.001
+Carbon of methane	 none 	1.125
+EntericFERM	 ENTERIC FERM 	0.001
+Enteric methane	 none 	1.5
+grossEnergyIntake	 kg 	18384.5025
+ash_conc	 kg 	0.059367399267399264
+CALCULATE	 VS 	613176.6261792012
+EntericFERM	 ENTERIC FERM 	0.001
+Carbon of methane	 none 	1.125
+EntericFERM	 ENTERIC FERM 	0.001
+Enteric methane	 none 	1.5
+grossEnergyIntake	 kg 	5791.454999999999
+ash_conc	 kg 	0.0534319534883721
+CALCULATE	 VS 	111235.75254242646
+theManure.GetdegC	 Kg 	84668.23744838964
+theManure.GetnondegC	 kg 	28283.001174166246
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	7240.264611826986
+VSnew	 Kg 	143778.40324575247
+MCF	 Kg 	0.28
+Bo	 Kg 	0.45
+theManure.GetdegC	 Kg 	38245.19834470488
+theManure.GetnondegC	 kg 	25797.30892901461
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	1863.0649896778361
+VSnew	 Kg 	143778.40324575247
+MCF	 Kg 	0.28
+Bo	 Kg 	0.45
+theManure.GetdegC	 Kg 	981308.76514928
+theManure.GetnondegC	 kg 	168802.84635961874
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	38823.278086536135
+VSnew	 Kg 	613176.6261792012
+MCF	 Kg 	0.28
+Bo	 Kg 	0.45
+theManure.GetdegC	 Kg 	422095.6005486638
+theManure.GetnondegC	 kg 	56978.09887422384
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	7042.891672223734
+VSnew	 Kg 	111235.75254242646
+MCF	 Kg 	0.28
+Bo	 Kg 	0.45
+Farm and scenario		inputFiles\DK\Dairy\farm_116214_1.xml
+C fixed from atmosphere	kg C/ha/yr	NaN
+C in imported feed	kg C/ha/yr	∞
+C in imported bedding	kg C/ha/yr	NaN
+C in fertiliser	kg C/ha/yr	NaN
+Total_C_input	kg C/ha/yr	∞
+C in exported milk	kg C/ha/yr	NaN
+C in exported meat	kg C/ha/yr	∞
+C in mortalities	kg C/ha/yr	NaN
+C in crop products sold	kg C/ha/yr	NaN
+C in exported manure	kg C/ha/yr	∞
+Change in C stored in the soil	kg C/ha/yr	NaN
+Total_C_output	kg C/ha/yr	∞
+C in CO2 emitted by the soil	kg C/ha/yr	NaN
+C in process storage losses	kg C/ha/yr	NaN
+C in grazed herbage	kg C/ha/yr	NaN
+C in pasture-fed feed	kg C/ha/yr	NaN
+C in crop products harvested	kg C/ha/yr	NaN
+C in feed waste	kg C/ha/yr	∞
+C in excreta deposited in housing	kg C/ha/yr	∞
+C in CO2 lost from housing	kg C/ha/yr	∞
+C in manure sent to storage	kg C/ha/yr	∞
+C in CO2 emission from storage	kg C/ha/yr	∞
+C in CH4 emission from storage	kg C/ha/yr	∞
+C in runoff from storage	kg C/ha/yr	NaN
+C in biogas CO2	kg C/ha/yr	NaN
+C in biogas CH4	kg C/ha/yr	NaN
+C in burnt residue CO	kg C/ha/yr	NaN
+C in burnt residue CO2	kg C/ha/yr	NaN
+C in burnt residue black C	kg C/ha/yr	NaN
+C in livestock CH4	kg C/ha/yr	∞
+C in livestock CO2	kg C/ha/yr	∞
+C in biogas supplementary feedstock	kg C/ha/yr	NaN
+C in feed fed in housing	kg C/ha/yr	∞
+C in bedding used in housing	kg C/ha/yr	NaN
+C in soil CH4 emission	kg C/ha/yr	NaN
+C lost from fertiliser C	kg C/yr	NaN
+C in excreta deposited on fields	kg C/ha/yr	NaN
+Change in soil C	kg C/ha/yr	NaN
+Total C emitted	kg C/ha/yr	∞
+N in imported manure	kg N/yr	NaN
+N fixation	kg N/ha/yr	NaN
+N deposited from atmosphere	kg N/ha/yr	NaN
+N in fertiliser	kg N/ha/yr	NaN
+N in imported crop products	kg N/ha/yr	∞
+N in biogas supplementary feedstock	kg N/ha/yr	NaN
+Total N input	kg N/ha/yr	∞
+N sold in crop products	kg N/ha/yr	NaN
+N sold in milk	kg N/ha/yr	NaN
+N exported in meat	kg N/ha/yr	∞
+N in mortalities	kg N/ha/yr	NaN
+N in exported manure	kg N/ha/yr	∞
+Total amount of N exported	kg N/ha/yr	∞
+N lost in NH3 emission from housing	kg N/ha/yr	∞
+N lost in N2 emission from manure storage	kg N/ha/yr	NaN
+N lost in N2O emission from manure storage	kg N/ha/yr	NaN
+N lost in NH3 emission from manure storage	kg N/ha/yr	∞
+N lost in runoff from manure storage	kg N/ha/yr	NaN
+N lost as N2 from the field	kg N/ha/yr	NaN
+N lost as N2O from the field	kg N/ha/yr	NaN
+N lost as NH3 emission from fertilisers	kg N/ha/yr	NaN
+N lost as NH3 from field-applied manure	kg N/ha/yr	NaN
+N lost as NO3 leaching from soil	kg N/ha/yr	NaN
+N lost from processing/stored crop products	kg N/ha/yr	NaN
+N lost in NH3 emission from urine deposited in field	kg N/ha/yr	NaN
+N lost as N2O in gases from burning crop residues	kg N/ha/yr	NaN
+N lost as NH3 in gases from burning crop residues	kg N/ha/yr	NaN
+N lost as NOx in gases from burning crop residues	kg N/ha/yr	NaN
+N lost in other gases from burning crop residues	kg N/ha/yr	NaN
+Change in N stored in soil	kg N/ha/yr	NaN
+Total_N_lost	kg N/ha/yr	∞
+N in grazed feed	kg N/ha/yr	NaN
+N fed in housing	kg N/ha/yr	∞
+N excreted in field	kg N/ha/yr	∞
+N excreted in housing	kg N/ha/yr	∞
+N input to storage in waste feed	kg N/ha/yr	∞
+N input to storage from housing	kg N/ha/yr	∞
+N ex storage	kg N/ha/yr	∞
+N applied in manure to fields	kg N/ha/yr	-∞
+N taken up by crops	kg N/ha/yr	NaN
+N input to soil in crop residues	kg N/ha/yr	NaN
+N removed in crop products harvested	kg N/ha/yr	NaN
+N in bedding	kg N/ha/yr	∞
+N in imported bedding	kg N/ha/yr	∞
+N in pasture-fed feed	kg N/ha/yr	NaN
+		0
+		0
+Enteric methane emissions	kg CO2 equivalents/yr	317138.39999999997
+Manure methane emissions	kg CO2 equivalents/yr	1925993.353173283
+Manure N2O emissions	kg CO2 equivalents/yr	0
+Field N2O emissions	kg CO2 equivalents/yr	0
+fieldCH4CO2Eq	kg CO2 equivalents/yr	0
+fieldCO2	kg CO2 equivalents/yr	0
+Change in C stored in soil	kg CO2 equivalents/yr	-0
+Total direct GHG emissions	kg CO2 equivalents/yr	2243131.753173283
+Total direct GHG emissions no soil seq	kg CO2 equivalents/yr	2243131.753173283
+Manure CCH4	kg manure CCH4	53106.43437058685
+Livestock CCH4	kg Livestock CCH4	8744.625
+Livestock CCH4	kg Livestock CCH4	8744.625
+VS1	 Kg VS /day 	0
+Housing NH3 emissions	kg CO2 equivalents/yr	103484.91228235116
+Manure storage NH3 emissions	kg CO2 equivalents/yr	40919.685677992944
+NH3 emissions from field-applied manure	kg CO2 equivalents/yr	0
+NH3 emissions from fertilisers	kg CO2 equivalents/yr	0
+N2O emissions resulting from leaching of N	kg CO2 equivalents/yr	0
+Total indirect emissions	kg CO2 equivalents/yr	144404.5979603441
+		0
+		0
+Agricultural area	 ha 	0
+Number of dairy ruminants	 	0
+Number of other ruminants	 	0
+Number of non-ruminants	 	7773
+Imported concentrate feed	t dry matter/yr	5698.169749050001
+Total farm milk production	kg/yr	0
+Total farm meat production	kg liveweight/yr	1551131.704047619
+Farm milk production per head	kg/yr	0
+Milk production per unit area	kg/ha/yr	NaN
+Sows	kg DM/day	6.38
+dailyEnergyIntake	 Kg 	91.27293354
+Sows	kg DM/day (2019)	2.775
+Sows	number	485
+grossEnergyIntake	 kg 	42964.51499999999
+ash_conc	 kg 	0.06894943887147337
+CALCULATE	 VS 	143778.40324575247
+Sows	VS	143778.40324575247
+Sows	DIG	0.883269592476489
+Sows	ash	160.5625583
+Finishing pigs	kg DM/day	2.73
+dailyEnergyIntake	 Kg 	39.006865845
+Finishing pigs	kg DM/day (2019)	0
+Finishing pigs	number	4603
+grossEnergyIntake	 kg 	18384.5025
+ash_conc	 kg 	0.059367399267399264
+CALCULATE	 VS 	613176.6261792012
+Finishing pigs	VS	613176.6261792012
+Finishing pigs	DIG	0.877875457875458
+Finishing pigs	ash	59.156645
+Weaner pigs - new	kg DM/day	0.86
+dailyEnergyIntake	 Kg 	12.38242302
+Weaner pigs - new	kg DM/day (2019)	3.376192
+Weaner pigs - new	number	2685
+grossEnergyIntake	 kg 	5791.454999999999
+ash_conc	 kg 	0.0534319534883721
+CALCULATE	 VS 	111235.75254242646
+Weaner pigs - new	VS	111235.75254242646
+Weaner pigs - new	DIG	0.8805697674418606
+Weaner pigs - new	ash	16.7722902

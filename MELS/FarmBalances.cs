@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Xml;
+using Microsoft.VisualBasic;
 /*! A class that named farmBalanceClass */
 class farmBalanceClass
 {
@@ -297,6 +298,15 @@ class farmBalanceClass
     double MaxPlantAvailWater = 0;
     double temp = 0;
     //! A constructor with one argument.
+    double VS=0;
+    double VS1=0;
+    double grossEnergyIntake=0;
+    double diet_ash=0;
+    double dietDigestibility=0;
+    double  dailyenergyIntake=0;
+
+
+
     /*!
       \param aParens, a string argument that points to parens.
     */
@@ -385,6 +395,9 @@ class farmBalanceClass
         {
             livestock anAnimalCategory = listOfLivestock[i];
             anAnimalCategory.CheckLivestockCBalance();
+
+            //var fullCH4C = anAnimalCategory.getCH4C() * 16 / 12;
+
             livestockCH4C += anAnimalCategory.getCH4C() * listOfLivestock[i].GetAvgNumberOfAnimal();
             livestockCO2C += anAnimalCategory.getCO2C() * listOfLivestock[i].GetAvgNumberOfAnimal();
             LivestockCconsumption += anAnimalCategory.GetCintake() * listOfLivestock[i].GetAvgNumberOfAnimal();
@@ -412,17 +425,30 @@ class farmBalanceClass
         biogasCO2C=0;
         manurestoreRunoffC = 0;
         double manurestoreCLoss = 0;
-        
+
+        var listLiveStockNames = new List<string>();
+
         for (int i = 0; i < listOfManurestores.Count; i++)
         {
             manureStore amanurestore2 = listOfManurestores[i];
-            amanurestore2.CheckManureStoreCBalance();
-            manurestoreCO2C += amanurestore2.GetCCO2ST();
-            manurestoreCH4C += amanurestore2.GetCCH4ST();
-            manurestoreRunoffC += amanurestore2.GetrunoffC();
-            biogasCH4C += amanurestore2.GetbiogasCH4C();
-            biogasCO2C += amanurestore2.GetbiogasCO2C();
-            biogasSupplC += amanurestore2.GetsupplementaryC();
+            housing tempHouse = amanurestore2.GettheHousing();
+            livestock tempLivestock = tempHouse.gettheLivestock();
+
+            if (!listLiveStockNames.Contains(tempLivestock.Getname()))
+            {
+                listLiveStockNames.Add(tempLivestock.Getname());
+                amanurestore2.CheckManureStoreCBalance();
+                manurestoreCO2C += amanurestore2.GetCCO2ST();
+                manurestoreCH4C += amanurestore2.GetCCH4ST();
+                manurestoreRunoffC += amanurestore2.GetrunoffC();
+                biogasCH4C += amanurestore2.GetbiogasCH4C();
+                biogasCO2C += amanurestore2.GetbiogasCO2C();
+                biogasSupplC += amanurestore2.GetsupplementaryC();
+            }
+            else
+            {
+                amanurestore2.CheckManureStoreCBalance();
+            }
         }
         manurestoreCLoss = manurestoreCH4C + manurestoreCO2C + manurestoreRunoffC;
         Cexport += biogasCO2C + biogasCH4C;
@@ -715,20 +741,33 @@ class farmBalanceClass
 
 
         ///do GHG budget
-        entericCH4CO2Eq = livestockCH4C * GlobalVars.Instance.GetCO2EqCH4();
-        manureCH4CO2Eq = manurestoreCH4C * GlobalVars.Instance.GetCO2EqCH4();
-        manureN2OCO2Eq = manureN2OEmission * GlobalVars.Instance.GetCO2EqN2O();
-        fieldN2OCO2Eq = fieldN2OEmission * GlobalVars.Instance.GetCO2EqN2O();
-        fieldCH4CO2Eq = soilCH4_CEmission * GlobalVars.Instance.GetCO2EqCH4();
+        //CCH4ST = CCH4ST;
+        VS1=VS1;
+        var wholeentericfCH4= livestockCH4C * 16/12;
+        entericCH4CO2Eq = wholeentericfCH4 * GlobalVars.Instance.GetCO2EqCH4();
+       
+        //We add the 1 forth that we are missing
+        var wholemanurestoreCH4 = manurestoreCH4C * 16 / 12;
+        manureCH4CO2Eq = wholemanurestoreCH4 * GlobalVars.Instance.GetCO2EqCH4();
+        
+        var wholemanureN2OEmissions = manureN2OEmission * 44/28;
+        manureN2OCO2Eq = wholemanureN2OEmissions * GlobalVars.Instance.GetCO2EqN2O();
+        
+        var wholefieldN2OEmission = fieldN2OEmission * 44/28;
+        fieldN2OCO2Eq = wholefieldN2OEmission * GlobalVars.Instance.GetCO2EqN2O();
+
+        var wholesoilCH4_CEmission = soilCH4_CEmission * 16/12; 
+        fieldCH4CO2Eq =  wholesoilCH4_CEmission * GlobalVars.Instance.GetCO2EqCH4();
+
         fieldCO2 = fertiliserCloss * GlobalVars.Instance.GetC_CO2();
         soilCO2Eq = -1 * CDeltaSoil * GlobalVars.Instance.GetCO2EqsoilC();
-        directGHGEmissionCO2Eq = entericCH4CO2Eq + manureCH4CO2Eq + manureN2OCO2Eq + fieldN2OCO2Eq + soilCO2Eq + fieldCH4CO2Eq + fieldCO2;
+        directGHGEmissionCO2Eq = entericCH4CO2Eq + manureCH4CO2Eq + manureN2OCO2Eq + fieldN2OCO2Eq + soilCO2Eq + fieldCH4CO2Eq + fieldCO2; 
 
-        housingNH3CO2Eq = housingNH3Loss * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O();
-        manurestoreNH3CO2Eq = manureNH3Emission * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O();
-        fieldmanureNH3CO2Eq = fieldmanureNH3Emission * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O();
-        fieldfertNH3CO2Eq = fertNH3NEmission * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O();
-        leachedNCO2Eq = Nleaching * GlobalVars.Instance.GetIndirectNO3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O();
+        housingNH3CO2Eq = housingNH3Loss * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O()* 44/28 ;
+        manurestoreNH3CO2Eq = manureNH3Emission * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O() * 44/28;
+        fieldmanureNH3CO2Eq = fieldmanureNH3Emission * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O()* 44/28;
+        fieldfertNH3CO2Eq = fertNH3NEmission * GlobalVars.Instance.GetIndirectNH3N2OFactor() * GlobalVars.Instance.GetCO2EqN2O()* 44/28;
+        leachedNCO2Eq = Nleaching * GlobalVars.Instance.GetIndirectNO3N2OFactor()  * GlobalVars.Instance.GetCO2EqN2O()* 44/28;
         indirectGHGCO2Eq = housingNH3CO2Eq + manurestoreNH3CO2Eq + fieldmanureNH3CO2Eq + fieldfertNH3CO2Eq + leachedNCO2Eq;
 
         for (int rotationID = 0; rotationID <= (maxRotation-minRotation); rotationID++)
@@ -1017,6 +1056,11 @@ class farmBalanceClass
         GlobalVars.Instance.writeInformationToFiles("fieldCO2Eq", "Fertiliser and liming CO2 emissions", "kg CO2/yr", fieldCO2, parens);        
         GlobalVars.Instance.writeInformationToFiles("soilCO2Eq", "Change in C stored in soil", "kg CO2 equivalents/yr", soilCO2Eq, parens);
         GlobalVars.Instance.writeInformationToFiles("directGHGEmissionCO2Eq", "Total direct GHG emissions", "kg CO2 equivalents/yr", directGHGEmissionCO2Eq, parens);
+        GlobalVars.Instance.writeInformationToFiles("units","Manure C","kg manure CCH4", manurestoreCH4C,parens);
+        GlobalVars.Instance.writeInformationToFiles("units","livestock","kg Livestock CCH4", livestockCH4C, parens);
+        GlobalVars.Instance.writeInformationToFiles("units","Livestock C","kg Livestock CCH4", livestockCH4C, parens);
+        //GlobalVars.Instance.writeInformationToFiles("CCH4ST","CCH4ST", "Kg", CCH4ST,parens);
+        GlobalVars.Instance.writeInformationToFiles ("VS1","VS1", " Kg VS /day ", VS1, parens);
         GlobalVars.Instance.writeEndTab();
         GlobalVars.Instance.writeStartTab("FarmIndirectGHG");
         GlobalVars.Instance.writeInformationToFiles("housingNH3CO2Eq", "Housing NH3 emissions", "kg CO2 equivalents/yr", housingNH3CO2Eq, parens);
@@ -1067,6 +1111,19 @@ class farmBalanceClass
         GlobalVars.Instance.writeInformationToFiles("MaxPlantAvailWater", "MaxPlantAvailWater", "mm", MaxPlantAvailWater, parens);
          GlobalVars.Instance.writeInformationToFiles("biogasSupplementaryN", "Biogas supplementary feedstock", "kgN/yr", biogasSupplN, parens);
        GlobalVars.Instance.writeEndTab();
+
+
+        GlobalVars.Instance.writeStartTab("Check");
+
+
+        GlobalVars.Instance.writeInformationToFiles("evap", "evaporation", "mm", evap, parens);
+        GlobalVars.Instance.writeInformationToFiles("transpire", "transpiration", "mm", transpire, parens);
+        GlobalVars.Instance.writeInformationToFiles("irrig", "irrigation", "mm", irrig, parens);
+        GlobalVars.Instance.writeInformationToFiles("drainage", "drainage", "mm", drainage, parens);
+        GlobalVars.Instance.writeInformationToFiles("MaxPlantAvailWater", "MaxPlantAvailWater", "mm", MaxPlantAvailWater, parens);
+         GlobalVars.Instance.writeInformationToFiles("biogasSupplementaryN", "Biogas supplementary feedstock", "kgN/yr", biogasSupplN, parens);
+       GlobalVars.Instance.writeEndTab();
+
 
         GlobalVars.Instance.writeInformationToFiles("totalFarmArea", "total farm area", "ha", agriculturalArea, parens);
         
@@ -1201,7 +1258,11 @@ class farmBalanceClass
         GlobalVars.Instance.writeSummaryExcel("Total direct GHG emissions", "kg CO2 equivalents/yr", directGHGEmissionCO2Eq);
         temp = entericCH4CO2Eq + manureCH4CO2Eq + manureN2OCO2Eq + fieldCH4CO2Eq + fieldN2OCO2Eq + fieldCO2;
         GlobalVars.Instance.writeSummaryExcel("Total direct GHG emissions no soil seq", "kg CO2 equivalents/yr", temp);
-        GlobalVars.Instance.writeSummaryExcel("", "", 0);
+        GlobalVars.Instance.writeSummaryExcel("Manure CCH4","kg manure CCH4", manurestoreCH4C);
+        GlobalVars.Instance.writeSummaryExcel("Livestock CCH4","kg Livestock CCH4", livestockCH4C);
+        GlobalVars.Instance.writeSummaryExcel("Livestock CCH4","kg Livestock CCH4", livestockCH4C);
+        //GlobalVars.Instance.writeSummaryExcel("CCH4ST", "Kg", CCH4ST);
+        GlobalVars.Instance.writeSummaryExcel("VS1", " Kg VS /day ", VS1);
 
         GlobalVars.Instance.writeSummaryExcel("Housing NH3 emissions", "kg CO2 equivalents/yr", housingNH3CO2Eq);
         GlobalVars.Instance.writeSummaryExcel("Manure storage NH3 emissions", "kg CO2 equivalents/yr", manurestoreNH3CO2Eq);
@@ -1223,6 +1284,9 @@ class farmBalanceClass
         GlobalVars.Instance.writeSummaryExcel("Farm milk production per head", "kg/yr", avgProductionMilkPerHead);
         GlobalVars.Instance.writeSummaryExcel("Milk production per unit area", "kg/ha/yr", farmMilkProduction / agriculturalArea);
 
+       
+    
+
         //GlobalVars.Instance.writeSummaryExcel("DMinGrazedFeed", "DM in grazed feed", "kg N/ha/yr", DMinGrazedFeed / agriculturalArea, parens);
         for (int i = 0; i < listOfLivestock.Count; i++)
         {
@@ -1230,7 +1294,8 @@ class farmBalanceClass
             string livestockName=anAnimalCategory.Getname();
             double DMintake = anAnimalCategory.GetDMintake()/ GlobalVars.avgNumberOfDays;
             GlobalVars.Instance.writeSummaryExcel(livestockName, "kg DM/day", DMintake);
-            
+           
+
             double DMintake_IPCC2019=0;
             if(anAnimalCategory.GetLiveStockIdentity() == 19) //calves
             {
@@ -1246,6 +1311,33 @@ class farmBalanceClass
             }
             double numAnimals = anAnimalCategory.GetAvgNumberOfAnimal();
             GlobalVars.Instance.writeSummaryExcel(livestockName, "number", numAnimals);
+
+            anAnimalCategory.CalculateVS();
+            double VS = anAnimalCategory.GetVS();
+            GlobalVars.Instance.writeSummaryExcel(livestockName, "VS", VS);
+
+            double Digestibility = anAnimalCategory.GetDigestibility();
+            GlobalVars.Instance.writeSummaryExcel(livestockName, "DIG", Digestibility);
+
+            double DietAsh = anAnimalCategory.GetDietAsh();
+            GlobalVars.Instance.writeSummaryExcel(livestockName, "ash", DietAsh);
+
+            //double dailyenergyIntake = anAnimalCategory.GetdailyenergyIntake();
+            //GlobalVars.Instance.writeSummaryExcel(livestockName, "dailyenergyintake", dailyenergyIntake);
+
+            //for (int i = 0; i < listOfManurestores.Count; i++)
+    
+            //manureStore amanurestore2 = listOfManurestores[i];
+            //double  manurestoreCH4C = amanurestore2.GetCCH4ST()
+            //GlobalVars.Instance.writeSummaryExcel(livestockName, "ash", CCH4ST);
+
+           
+            //double CinManureSentToStorage = GetCinManureSentToStorage();
+            //GlobalVars.Instance.writeSummaryExcel(livestockName, "ash", CinManureSentToStorage);
+
+
+
+
         }
     }
 }

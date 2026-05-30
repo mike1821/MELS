@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Transactions;
 using System.Xml;
 //! A class named livestock.
 
@@ -90,7 +91,7 @@ public class livestock
     double avgNumberOfAnimal;
 
     double avgProductionMilk;
-    double avgProductionMeat;
+    double avgProductionMeat { get; set; }
     double avgProductionECM;
     double efficiencyProteinMilk;
     List<housingRecord> housingDetails;
@@ -100,6 +101,9 @@ public class livestock
     int speciesGroup;
     int LivestockType; //finding parameter for this type
     double liveweight;
+
+    double farrowIndex;
+
     double startWeight;
     double endWeight;
     double numberWeaners;
@@ -135,6 +139,9 @@ public class livestock
     double maxNuseEfficiency;
 
     double DMintake;
+    double GrainDMintake;
+    List<int> GrainFeedCodes = new List<int>() { 261, 262, 449, 549, 924, 339, 340 };
+
     double DMintake_IPCC2019;
     double DMgrazed;
     double FE;
@@ -184,6 +191,12 @@ public class livestock
     /*!
      \return a boolean value.
     */
+    double grossEnergyIntake=0;
+    public double GetgrossEnergyIntake() { return grossEnergyIntake;}
+    double ash_conc=0;
+    public double Getash_conc() { return ash_conc;}
+    double dietDigestibility=0;
+    public double GetdietDigestibility() { return dietDigestibility;}
     public bool GetisDairy() { return isDairy; }
     //! A normal member, Get CH4C. Returning one double value.
     /*!
@@ -350,6 +363,8 @@ public class livestock
      \return a double value.
     */
     public double Getliveweight() { return liveweight; }
+
+    public double GetFarrowIndex() { return farrowIndex; }
     //! A normal member, Get DMintake. Returning one double value.
     /*!
      \return a double value.
@@ -363,6 +378,7 @@ public class livestock
         //MELS-2023
 
         double dailyenergyIntake = energyIntake/GlobalVars.avgNumberOfDays;
+        GlobalVars.Instance.writeSummaryExcel("dailyEnergyIntake", " Kg ", dailyenergyIntake);
         switch (livestockType)
         {
             case 1:
@@ -394,6 +410,7 @@ public class livestock
         //MELS-2023
 
         double dailyenergyIntake = energyIntake/GlobalVars.avgNumberOfDays;
+        GlobalVars.Instance.writeSummaryExcel("dailyenergyIntake", " Kg ", dailyenergyIntake);
         return liveweight*0.75*( ((0.0582*dailyenergyIntake - 0.00266*(dailyenergyIntake*dailyenergyIntake) - 0.1128)) / (0.239*dailyenergyIntake) );
     }
     //! A normal member, Get Digestibility. Returning one double value.
@@ -598,6 +615,8 @@ public class livestock
             }
             paramFile.setPath(basePath + ".Liveweight(0)");
             liveweight = paramFile.getItemDouble("Value");
+            paramFile.setPath(basePath + ".FarrowIndex(0)");
+            farrowIndex = paramFile.getItemDouble("Value");
             paramFile.setPath(basePath + ".Age(0)");
             age = paramFile.getItemDouble("Value");
             paramFile.setPath(basePath + ".Mortality(0)");
@@ -643,6 +662,9 @@ public class livestock
                     double MaxLiveweightGain = paramFile.getItemDouble("Value");
 
                     avgProductionMeat = (endWeight - startWeight) / duration;
+                    GlobalVars.Instance.writeSummaryExcel("endWeight", " endWeight ", endWeight);
+                    GlobalVars.Instance.writeSummaryExcel("startWeight", "startWeight ", startWeight);
+                    GlobalVars.Instance.writeSummaryExcel("duration", "duration ", duration);
                     if (avgProductionMeat > MaxLiveweightGain)
                     {
                         string messageString = ("Growth rate of " + name + " is greater than the maximum permitted");
@@ -652,6 +674,10 @@ public class livestock
                         avgProductionMeat += endWeightWeaners * numberWeaners / duration;
                     paramFile.setPath(basePath + ".ProductionCycle(0).MaxNuseEfficiency(0)");
                     maxNuseEfficiency = paramFile.getItemDouble("Value");
+                    GlobalVars.Instance.writeSummaryExcel("endWeightWeaners", " endWeightWeaners ", endWeightWeaners);
+                    GlobalVars.Instance.writeSummaryExcel("numberWeaners", "numberWeaners ", numberWeaners);
+                    GlobalVars.Instance.writeSummaryExcel("duration", "duration ", duration);
+                    GlobalVars.Instance.writeSummaryExcel(" avgProductionMeat", " avgProductionMeat ",  avgProductionMeat);
 
                 }
             }
@@ -758,6 +784,7 @@ public class livestock
                         maintenanceEnergy = maintenanceEnergyCoeff * (0.26 * Math.Pow(liveweight, 0.75) * Math.Exp(-0.03 * 6.0)) / efficiencyMaintenance
                             + 0.09 * (energyIntake / GlobalVars.avgNumberOfDays);//SRC (1990) eq 1.21, minus EGRAZE and ECOLD
                 }
+                
                 if (speciesGroup == 2)
                 {
                     maintenanceEnergy = 0.44 * Math.Pow(liveweight, 0.75);
@@ -774,7 +801,6 @@ public class livestock
                             + 0.09 * (energyIntake / GlobalVars.avgNumberOfDays);//SRC (1990) eq 1.21, minus EGRAZE and ECOLD
                 }
                 break;
-      
             default: 
                     string messageString=("Energy system for " + name + " not found");
                     GlobalVars.Instance.Error(messageString);
@@ -821,9 +847,11 @@ public class livestock
         double milkEnergyContentPerkg=0;
         switch (speciesGroup)
         {
-            case 1: milkEnergyContentPerkg = GlobalVars.Instance.GetECM(1, milkFat/10, milkNconc * 6.38 * 100) * 3.054;//Australian standards state 3.054 MJ/kg ECM
+            case 1: 
+                milkEnergyContentPerkg = GlobalVars.Instance.GetECM(1, milkFat/10, milkNconc * 6.38 * 100) * 3.054;//Australian standards state 3.054 MJ/kg ECM
                 break;
-            case 2: break;
+            case 2:
+                break;
             case 3: milkEnergyContentPerkg = 0.0328 * milkFat + 0.0025 * 42 /*assume 6 weeks for day of lactation*/ + 2.203;
                 break;
         }
@@ -1272,6 +1300,10 @@ public class livestock
             feedItem anItem = feedRation[k];
             double amount = anItem.Getamount();
             DMintake += GlobalVars.avgNumberOfDays * amount;
+            if (GrainFeedCodes.Contains(anItem.GetFeedCode()))
+            {
+                GrainDMintake += GlobalVars.avgNumberOfDays * amount;
+            }
             energyIntake += GlobalVars.avgNumberOfDays * amount * anItem.Getenergy_conc();
             diet_ash += GlobalVars.avgNumberOfDays * amount * anItem.Getash_conc();
             Nintake += GlobalVars.avgNumberOfDays * amount * anItem.GetN_conc();
@@ -1319,7 +1351,7 @@ public class livestock
                 //double tot = dailyCP + dailyFat + dailyFibre + dailyNDF;
                 //double test = DMintake / numDays;
 
-                //methane = 63 + 79 * dailyFibre + 10 * dailyNDF
+                // = 63 + 79 * dailyFibre + 10 * dailyNDF
                 //      + 26 * dailyCP - 212 * dailyFat;
                 //methane /= 1000.0;
                 //methane *= numDays;
@@ -1327,32 +1359,54 @@ public class livestock
             case 2:
                 double grossEnergyIntake = 18.4 * DMintake;
                 double diet_NDF_prop = diet_NDF / DMintake;
-                if (isDairy)
+
+                if(speciesGroup == 1)
                 {
-                    if ((digestibilityDiet >= 0.7) && (diet_NDF_prop <= 0.35))
-                        entericTier2MCF = 0.057;
-                    if ((digestibilityDiet >= 0.7) && (diet_NDF_prop > 0.35))
-                        entericTier2MCF = 0.06;
-                    if ((digestibilityDiet < 0.7) && (digestibilityDiet >= 0.63) && (diet_NDF_prop > 0.35))
-                        entericTier2MCF = 0.063;
-                    if ((digestibilityDiet < 0.63) && (diet_NDF_prop > 0.35))
-                        entericTier2MCF = 0.065;
+                    if (isDairy)
+                    {
+                        if ((digestibilityDiet >= 0.7) && (diet_NDF_prop <= 0.35))
+                            entericTier2MCF = 0.057;
+                        if ((digestibilityDiet >= 0.7) && (diet_NDF_prop > 0.35))
+                            entericTier2MCF = 0.06;
+                        if ((digestibilityDiet < 0.7) && (digestibilityDiet >= 0.63) && (diet_NDF_prop > 0.37))
+                            entericTier2MCF = 0.063;
+                        if ((digestibilityDiet < 0.63) && (diet_NDF_prop > 0.38))
+                            entericTier2MCF = 0.065;
+                    }
+                    else
+                    {
+
+
+                        if (digestibilityDiet <= 0.62)
+                            entericTier2MCF = 0.07;
+                        if ((digestibilityDiet > 0.62) && (digestibilityDiet <= 0.71))
+                            entericTier2MCF = 0.063;
+                        if ((digestibilityDiet >= 0.72) && (digestibilityDiet <= 0.75))
+                            entericTier2MCF = 0.04;
+                        if (digestibilityDiet > 0.75)
+                            entericTier2MCF = 0.03;
+                    }
+                    methane = grossEnergyIntake * entericTier2MCF / 55.65;//1.13
                 }
-                else
+                else if(speciesGroup == 2)
                 {
-                    if (digestibilityDiet <= 0.62)
-                        entericTier2MCF = 0.07;
-                    if ((digestibilityDiet < 0.71) && (digestibilityDiet >= 0.62))
-                        entericTier2MCF = 0.063;
-                    if (digestibilityDiet >= 0.72)
-                        entericTier2MCF = 0.057;
-                    if (digestibilityDiet >= 0.7)
-                        entericTier2MCF = 0.04;
-                    if (digestibilityDiet > 0.75)
-                        entericTier2MCF = 0.03;
+                    if(name == "Sows")
+                    {
+                        methane = 1.5;
+                    }else if(name == "Finishing pigs")
+                    {
+                        methane = 1.5
+                        ;
+                    }else if(name=="Weaner pigs - new")
+                    {
+                    methane = 1.5
+                     ;
+                    }
                 }
 
-                methane = grossEnergyIntake * entericTier2MCF / 55.65;//1.13
+              GlobalVars.Instance.writeSummaryExcel("EntericFERM", " ENTERIC FERM ", entericTier2MCF);  
+
+                
                 break;
         }
         double methane_reduction = 0;
@@ -1385,6 +1439,8 @@ public class livestock
         urineC = urineProp * Cintake;
         CH4C = entericMethane() * 12 / 16;
         CO2C=Cintake - (milkC + growthC + mortalitiesC + faecalC + urineC + CH4C);
+        GlobalVars.Instance.writeSummaryExcel("Carbon of methane", " none ", CH4C);
+        GlobalVars.Instance.writeSummaryExcel("Enteric methane", " none ", entericMethane());
 
         CexcretionToPasture = propExcretaField * (faecalC + urineC);
         //methane emission during grazing
@@ -1411,10 +1467,11 @@ public class livestock
     {
         milkN = GlobalVars.avgNumberOfDays * avgProductionMilk * milkNconc;
         double totalGrowthN = 0;
-        if (avgProductionMeat>=0)
-            totalGrowthN= GlobalVars.avgNumberOfDays * avgProductionMeat * growthNconc;
-        else
-            totalGrowthN = avgProductionMeat * GlobalVars.avgNumberOfDays * dailyGrowthProteinPerkg()/6.25;
+        totalGrowthN = GlobalVars.avgNumberOfDays * avgProductionMeat * growthNconc;
+        //if (avgProductionMeat>=0)
+        //    totalGrowthN= GlobalVars.avgNumberOfDays * avgProductionMeat * growthNconc;
+        //else
+        //    totalGrowthN = avgProductionMeat * GlobalVars.avgNumberOfDays * dailyGrowthProteinPerkg()/6.25;
         mortalitiesN = mortalityCoefficient / 2 * totalGrowthN;
         growthN = totalGrowthN - mortalitiesN;
         double ashConc = diet_ash / DMintake;
@@ -1440,7 +1497,7 @@ public class livestock
         DoCarbon();
         DoNitrogen();
         GetExcretaDeposition();
-        CalculateVS();
+        //CalculateVS();
     }
     //! a normal member, Get Excreta Deposition.
     /*!
@@ -1711,7 +1768,7 @@ public class livestock
     {
         intake();
         DoGrowingPigs();
-        CalculateVS();
+        //CalculateVS();
     }
     //! a normal member. Do Growing pigs
     /*!
@@ -1927,12 +1984,34 @@ public class livestock
     {
         double numDays = GlobalVars.avgNumberOfDays;
 
-        double grossEnergyIntake = 18*GetDMintake()/numDays;
-        double dietDigestibility = GetDigestibility()/numDays;
-        double ash_conc = GetDietAsh()/DMintake;
+        double grossEnergyIntake = 18.45*GetDMintake() ;
+        double dietDigestibility = GetDigestibility();
+        double ash_conc = GetDietAsh()  / GetDMintake() ;
+        GlobalVars.Instance.writeSummaryExcel("grossEnergyIntake", " kg ", grossEnergyIntake);
+        GlobalVars.Instance.writeSummaryExcel("ash_conc", " kg ", ash_conc);
+        Console.WriteLine("avgNumberOfAnimal: "+ avgNumberOfAnimal);
+
+        double ue = 0;
+        switch (speciesGroup)
+        {
+            case 1:
+                if (GrainDMintake >= DMintake * 0.85)
+                {
+                    ue = 0.02;
+                }
+                else
+                {
+                    ue = 0.04;
+                }
+                break;
+            case 2:
+                ue = 0.02;
+                break;
+        }
 
         //MELS-2023      
-        VS = grossEnergyIntake*(1-dietDigestibility) + 0.4*(grossEnergyIntake*((1-ash_conc)/18.45)); 
+        VS = ((grossEnergyIntake*(1-dietDigestibility) + (ue * grossEnergyIntake))*((1-ash_conc)/18.45))*avgNumberOfAnimal;
+        GlobalVars.Instance.writeSummaryExcel("CALCULATE", " VS ", VS);
     }
     //! a normal member. Write Livestock File.
     /*!

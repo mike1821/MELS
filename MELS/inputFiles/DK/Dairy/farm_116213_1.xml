@@ -1,0 +1,344 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <Farm>
+    <Identity>116212</Identity>
+    <FarmNumber>116212</FarmNumber>
+    <FarmOwnerName> Evangelos Alexandropoulos - Pigs 2</FarmOwnerName>
+    <FarmOwnerAddress />
+    <FarmOwnerZipCode />
+    <FarmOwnerTown />
+    <FarmDescription />
+    <AgroEcologicalZone>17</AgroEcologicalZone>
+    <GeographicalZone>West</GeographicalZone>
+    <FarmType>2</FarmType>
+    <FarmTypeDescription>Svineavler</FarmTypeDescription>
+    <SelectedScenario>
+      <Identity>1</Identity>
+      <FarmNumber>116212</FarmNumber>
+      <Name>Scenario 1</Name>
+      <NumberOfScenario>1</NumberOfScenario>
+      <IS-ID>1</IS-ID>
+      <ES-ID>1</ES-ID>
+      <InventorySystem>
+        <Name>IPCC 2006 </Name>
+        <Value>1</Value>
+      </InventorySystem>
+      <Livestock>
+        <Identity>1</Identity>
+        <Species_group>2</Species_group>
+        <LivestockType>1</LivestockType>
+        <NameOfAnimals>Sows</NameOfAnimals>
+        <NumberOfAnimals>360</NumberOfAnimals>
+        <ProductionLevel3>60</ProductionLevel3>
+        <ScenarioID>1</ScenarioID>
+        <HerdID>1</HerdID>
+        <ProductionLevel>25.3</ProductionLevel>
+        <ProductionLevel2>1.1</ProductionLevel2>
+        <itemFed>
+          <Identity>1</Identity>
+          <FeedCode>339</FeedCode>
+          <Name>Maize Grain</Name>
+          <Amount>2.58</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>2</Identity>
+          <FeedCode>340</FeedCode>
+          <Name>Barley Grain</Name>
+          <Amount>1.16</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>3</Identity>
+          <FeedCode>155</FeedCode>
+          <Name>Soyabean meal</Name>
+          <Amount>1.47</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>4</Identity>
+          <FeedCode>232</FeedCode>
+          <Name>Wheat bran</Name>
+          <Amount>0.35</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>4</Identity>
+          <FeedCode>929</FeedCode>
+          <Name>Unknown secondary product</Name>
+          <Amount>0.12</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>5</Identity>
+          <FeedCode>927</FeedCode>
+          <Name>Unknown main product</Name>
+          <Amount>0.13</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <Housing>
+          <Identity>2</Identity>
+          <HousingType>8</HousingType>
+          <NameOfHousing>Single-housed, fully-slatted</NameOfHousing>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <PropTime>0.61</PropTime>
+          <HerdID>1</HerdID>
+          <ManureRecipient>
+            <Identity>1</Identity>
+            <StorageType>1</StorageType>
+            <StorageName>Slurry tank without crust/cover</StorageName>
+            <Stable>8</Stable>
+            <HerdID>1</HerdID>
+            <LivestockType>1</LivestockType>
+            <Species_group>2</Species_group>
+          </ManureRecipient>
+        </Housing>
+        <Housing>
+          <Identity>3</Identity>
+          <HousingType>11</HousingType>
+          <NameOfHousing>Boxed, fully-slatted</NameOfHousing>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <PropTime>0.39</PropTime>
+          <HerdID>1</HerdID>
+          <ManureRecipient>
+            <Identity>2</Identity>
+            <StorageType>1</StorageType>
+            <StorageName>Slurry tank without crust/cover</StorageName>
+            <Stable>11</Stable>
+            <HerdID>1</HerdID>
+            <LivestockType>1</LivestockType>
+            <Species_group>2</Species_group>
+          </ManureRecipient>
+        </Housing>
+      </Livestock>
+      <Livestock>
+        <Identity>2</Identity>
+        <Species_group>2</Species_group>
+        <LivestockType>2</LivestockType>
+        <NameOfAnimals>Finishing pigs</NameOfAnimals>
+        <NumberOfAnimals>2722</NumberOfAnimals>
+        <ProductionLevel3>30</ProductionLevel3>
+        <ScenarioID>1</ScenarioID>
+        <HerdID>2</HerdID>
+        <ProductionLevel>30</ProductionLevel>
+        <ProductionLevel2>110</ProductionLevel2>
+        <itemFed>
+          <Identity>6</Identity>
+          <FeedCode>339</FeedCode>
+          <Name>Maize Grain</Name>
+          <Amount>1.29</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>7</Identity>
+          <FeedCode>340</FeedCode>
+          <Name>Barley Grain</Name>
+          <Amount>0.52</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+          </itemFed>
+        <itemFed>
+          <Identity>4</Identity>
+          <FeedCode>232</FeedCode>
+          <Name>Wheat bran</Name>
+          <Amount>0.18</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>1</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>1</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>8</Identity>
+          <FeedCode>155</FeedCode>
+          <Name>Soyabean meal</Name>
+          <Amount>0.53</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>9</Identity>
+          <FeedCode>929</FeedCode>
+          <Name>Unknown main product</Name>
+          <Amount>0.04</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>10</Identity>
+          <FeedCode>927</FeedCode>
+          <Name>Unknown main product</Name>
+          <Amount>0.04</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <Housing>
+          <Identity>4</Identity>
+          <HousingType>13</HousingType>
+          <NameOfHousing>Fully-slatted floor</NameOfHousing>
+          <LivestockType>2</LivestockType>
+          <Species_group>2</Species_group>
+          <PropTime>1</PropTime>
+          <HerdID>2</HerdID>
+          <ManureRecipient>
+            <Identity>3</Identity>
+            <StorageType>1</StorageType>
+            <StorageName>Slurry tank without crust/cover</StorageName>
+            <Stable>13</Stable>
+            <HerdID>2</HerdID>
+            <LivestockType>2</LivestockType>
+            <Species_group>2</Species_group>
+          </ManureRecipient>
+        </Housing>
+      </Livestock>
+      <Livestock>
+        <Identity>3</Identity>
+        <Species_group>2</Species_group>
+        <LivestockType>3</LivestockType>
+        <NameOfAnimals>Weaner pigs - new</NameOfAnimals>
+        <NumberOfAnimals>1588</NumberOfAnimals>
+        <ProductionLevel3>0</ProductionLevel3>
+        <ScenarioID>1</ScenarioID>
+        <HerdID>3</HerdID>
+        <ProductionLevel>7</ProductionLevel>
+        <ProductionLevel2>30</ProductionLevel2>
+        <itemFed>
+          <Identity>19</Identity>
+          <FeedCode>339</FeedCode>
+          <Name>Maize Grain</Name>
+          <Amount>0.44</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>4</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>20</Identity>
+          <FeedCode>224</FeedCode>
+          <Name>Barley Grain</Name>
+          <Amount>0.175</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>4</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>21</Identity>
+          <FeedCode>155</FeedCode>
+          <Name>Soyabean meal</Name>
+          <Amount>0.18</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>4</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>22</Identity>
+          <FeedCode>232</FeedCode>
+          <Name>Wheat bran</Name>
+          <Amount>0.06</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>4</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>23</Identity>
+          <FeedCode>929</FeedCode>
+          <Name>Unknown main product</Name>
+          <Amount>0.015</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>4</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>24</Identity>
+          <FeedCode>927</FeedCode>
+          <Name>Unknown main product</Name>
+          <Amount>0.013</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <HerdID>4</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <Housing>
+          <Identity>1</Identity>
+          <HousingType>6</HousingType>
+          <NameOfHousing>Deep litter</NameOfHousing>
+          <LivestockType>3</LivestockType>
+          <Species_group>2</Species_group>
+          <PropTime>1</PropTime>
+          <HerdID>4</HerdID>
+          <ManureRecipient>
+            <Identity>3</Identity>
+            <StorageType>1</StorageType>
+            <StorageName>Slurry tank without crust/cover</StorageName>
+            <Stable>13</Stable>
+            <HerdID>3</HerdID>
+            <LivestockType>2</LivestockType>
+            <Species_group>3</Species_group>
+          </ManureRecipient>
+        </Housing>
+      </Livestock>
+      <EnergySystem>
+        <Name>Metabolisable energy</Name>
+        <Value>1</Value>
+      </EnergySystem>
+    </SelectedScenario>
+    <NDepositionRate>
+      <Description>Rate of deposition of N from the atmosphere</Description>
+      <Value>10</Value>
+      <Units>Kg N/ha/year</Units>
+      <FarmNumber>116212</FarmNumber>
+    </NDepositionRate>
+  </Farm>
+</NewDataSet>

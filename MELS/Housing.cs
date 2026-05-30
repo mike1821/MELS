@@ -51,6 +51,7 @@ public class housing
     /*!
      \param aValue, a double argument.
     */
+    public int GetHousingType() { return HousingType; }
     public void SetproportionDegradable(double aValue) { proportionDegradable = aValue; }
     //! A normal member, Set Proportion Nondegradable. Taking one argument.
     /*!
@@ -361,7 +362,7 @@ public class housing
     /*!
      \more details.
     */
-    public void DoHousing()
+    public void DoHousing(double percentage = 1)
     {
         propTimeThisHouse = 0;
         for (int i = 0; i < theLivestock.GethousingDetails().Count; i++)
@@ -400,7 +401,7 @@ public class housing
         }
         //DWaste = propTimeThisHouse *  amount * theLivestock.GetAvgNumberOfAnimal() * GlobalVars.avgNumberOfDays;
         DoCarbon();
-        DoNitrogen();
+        DoNitrogen(percentage);
         for (int i = 0; i < manurestoreDetails.Count; i++)
         {
             GlobalVars.manurestoreRecord amanurestoreRecord = manurestoreDetails[i];
@@ -586,11 +587,11 @@ public class housing
         }
     }
     //! A normal member, Do Nitrogen.
-    public void DoNitrogen()
+    public void DoNitrogen(double percentage)
     {
         if (theLivestock.GetpropExcretaField() < 1.0)
         {
-            NtanInhouse = propTimeThisHouse * (1 - theLivestock.GetpropExcretaField()) * theLivestock.GeturineN() * theLivestock.GetAvgNumberOfAnimal(); //1.37
+            NtanInhouse = propTimeThisHouse * (1 - theLivestock.GetpropExcretaField()) * theLivestock.GeturineN() * theLivestock.GetAvgNumberOfAnimal() * percentage; //1.37
             double amount = 0;
             double N_conc = 0;
             TANtoThisStore[0] = 0;

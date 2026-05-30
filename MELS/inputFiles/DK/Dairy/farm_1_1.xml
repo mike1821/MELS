@@ -28,7 +28,7 @@
         <Species_group>1</Species_group>
         <LivestockType>1</LivestockType>
         <NameOfAnimals>Holstein types - dairy</NameOfAnimals>
-        <NumberOfAnimals>300.00</NumberOfAnimals>
+        <NumberOfAnimals>350.00</NumberOfAnimals>
         <avgProductionMilk>8500</avgProductionMilk>
         <avgProductionMeat>0</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
@@ -47,8 +47,8 @@
         </itemFed>
         <itemFed>
           <Identity>8</Identity>
-          <FeedCode>244</FeedCode>
-          <Name>Maize germ</Name>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
           <Amount>5.6958</Amount>
           <Grazed>false</Grazed>
           <LivestockType>1</LivestockType>
@@ -91,8 +91,8 @@
         </itemFed>
         <itemFed>
           <Identity>21</Identity>
-          <FeedCode>263</FeedCode>
-          <Name>Maize stillage</Name>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
           <Amount>3.25</Amount>
           <Grazed>false</Grazed>
           <LivestockType>1</LivestockType>
@@ -131,7 +131,7 @@
           <PropTime>1</PropTime>
           <HerdID>1</HerdID>
           <ManureRecipient>
-            <Identity>1</Identity>
+            <Identity>3</Identity>
             <StorageType>3</StorageType>
             <StorageName>Dunghill without cover</StorageName>
             <Stable>6</Stable>
@@ -145,8 +145,126 @@
         <Identity>2</Identity>
         <Species_group>1</Species_group>
         <LivestockType>2</LivestockType>
+        <NameOfAnimals>Holstein types - Dry period</NameOfAnimals>
+        <NumberOfAnimals>10.00</NumberOfAnimals>
+        <avgProductionMilk>0</avgProductionMilk>
+        <avgProductionMeat>700</avgProductionMeat>
+        <ProductionLevel3>0</ProductionLevel3>
+        <ScenarioID>1</ScenarioID>
+        <HerdID>1</HerdID>
+        <itemFed>
+          <Identity>2</Identity>
+          <FeedCode>155</FeedCode>
+          <Name>Soyabean meal</Name>
+          <Amount>0.528</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>6</Identity>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
+          <Amount>1.5534</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>11</Identity>
+          <FeedCode>927</FeedCode>
+          <Name>Sodium Chloride</Name>
+          <Amount>0.02988</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>13</Identity>
+          <FeedCode>928</FeedCode>
+          <Name>Calcium carbonate</Name>
+          <Amount>0.02997</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>18</Identity>
+          <FeedCode>929</FeedCode>
+          <Name>Regulator</Name>
+          <Amount>0.2112</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>22</Identity>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
+          <Amount>3.25</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>25</Identity>
+          <FeedCode>625</FeedCode>
+          <Name>Clover hay, high fodder index</Name>
+          <Amount>0.894</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>29</Identity>
+          <FeedCode>785</FeedCode>
+          <Name>Oat - straw</Name>
+          <Amount>0.892</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <Housing>
+          <Identity>2</Identity>
+          <HousingType>6</HousingType>
+          <NameOfHousing>Deep litter</NameOfHousing>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <PropTime>1</PropTime>
+          <HerdID>2</HerdID>
+          <ManureRecipient>
+            <Identity>1</Identity>
+            <StorageType>3</StorageType>
+            <StorageName>Dunghill without cover</StorageName>
+            <Stable>6</Stable>
+            <HerdID>2</HerdID>
+            <LivestockType>2</LivestockType>
+            <Species_group>1</Species_group>
+          </ManureRecipient>
+        </Housing>
+      </Livestock>
+      <Livestock>
+        <Identity>3</Identity>
+        <Species_group>1</Species_group>
+        <LivestockType>2</LivestockType>
         <NameOfAnimals>Holstein types - heifers</NameOfAnimals>
-        <NumberOfAnimals>170.00</NumberOfAnimals>
+        <NumberOfAnimals>35</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>700</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
@@ -154,8 +272,8 @@
         <HerdID>2</HerdID>
         <itemFed>
           <Identity>2</Identity>
-          <FeedCode>155</FeedCode>
-          <Name>Soyabean meal</Name>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
           <Amount>0.528</Amount>
           <Grazed>false</Grazed>
           <LivestockType>2</LivestockType>
@@ -209,8 +327,8 @@
         </itemFed>
         <itemFed>
           <Identity>22</Identity>
-          <FeedCode>263</FeedCode>
-          <Name>Maize stillage</Name>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
           <Amount>3.25</Amount>
           <Grazed>false</Grazed>
           <LivestockType>2</LivestockType>
@@ -260,7 +378,125 @@
         </Housing>
       </Livestock>
       <Livestock>
-        <Identity>3</Identity>
+        <Identity>4</Identity>
+        <Species_group>1</Species_group>
+        <LivestockType>2</LivestockType>
+        <NameOfAnimals>Holstein types - heifers</NameOfAnimals>
+        <NumberOfAnimals>120.00</NumberOfAnimals>
+        <avgProductionMilk>0</avgProductionMilk>
+        <avgProductionMeat>700</avgProductionMeat>
+        <ProductionLevel3>0</ProductionLevel3>
+        <ScenarioID>1</ScenarioID>
+        <HerdID>2</HerdID>
+        <itemFed>
+          <Identity>2</Identity>
+          <FeedCode>155</FeedCode>
+          <Name>Soyabean meal</Name>
+          <Amount>0.540</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>6</Identity>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
+          <Amount>1.056</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>11</Identity>
+          <FeedCode>927</FeedCode>
+          <Name>Sodium Chloride</Name>
+          <Amount>0.015</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>13</Identity>
+          <FeedCode>928</FeedCode>
+          <Name>Calcium carbonate</Name>
+          <Amount>0.015</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>18</Identity>
+          <FeedCode>929</FeedCode>
+          <Name>Regulator</Name>
+          <Amount>0.15</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>22</Identity>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
+          <Amount>2.64</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>25</Identity>
+          <FeedCode>625</FeedCode>
+          <Name>Clover hay, high fodder index</Name>
+          <Amount>0.430</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <itemFed>
+          <Identity>29</Identity>
+          <FeedCode>785</FeedCode>
+          <Name>Oat - straw</Name>
+          <Amount>0.430</Amount>
+          <Grazed>false</Grazed>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <HerdID>2</HerdID>
+          <Unit>kg DM/day</Unit>
+        </itemFed>
+        <Housing>
+          <Identity>2</Identity>
+          <HousingType>6</HousingType>
+          <NameOfHousing>Deep litter</NameOfHousing>
+          <LivestockType>2</LivestockType>
+          <Species_group>1</Species_group>
+          <PropTime>1</PropTime>
+          <HerdID>2</HerdID>
+          <ManureRecipient>
+            <Identity>2</Identity>
+            <StorageType>3</StorageType>
+            <StorageName>Dunghill without cover</StorageName>
+            <Stable>6</Stable>
+            <HerdID>2</HerdID>
+            <LivestockType>2</LivestockType>
+            <Species_group>1</Species_group>
+          </ManureRecipient>
+        </Housing>
+      </Livestock>
+      <Livestock>
+        <Identity>5</Identity>
         <Species_group>1</Species_group>
         <LivestockType>3</LivestockType>
         <NameOfAnimals>Holstein types - young bulls</NameOfAnimals>
@@ -283,8 +519,8 @@
         </itemFed>
         <itemFed>
           <Identity>7</Identity>
-          <FeedCode>244</FeedCode>
-          <Name>Maize germ</Name>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
           <Amount>1.5534</Amount>
           <Grazed>false</Grazed>
           <LivestockType>3</LivestockType>
@@ -327,8 +563,8 @@
         </itemFed>
         <itemFed>
           <Identity>23</Identity>
-          <FeedCode>263</FeedCode>
-          <Name>Maize stillage</Name>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
           <Amount>3.25</Amount>
           <Grazed>false</Grazed>
           <LivestockType>3</LivestockType>
@@ -378,10 +614,10 @@
         </Housing>
       </Livestock>
       <Livestock>
-        <Identity>4</Identity>
+        <Identity>6</Identity>
         <Species_group>1</Species_group>
-        <LivestockType>3</LivestockType>
-        <NameOfAnimals>Holstein types - young bulls</NameOfAnimals>
+        <LivestockType>2</LivestockType>
+        <NameOfAnimals>Holstein types - bulls</NameOfAnimals>
         <NumberOfAnimals>20.00</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>8500</avgProductionMeat>
@@ -401,8 +637,8 @@
         </itemFed>
         <itemFed>
           <Identity>7</Identity>
-          <FeedCode>244</FeedCode>
-          <Name>Maize germ</Name>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
           <Amount>5.6958</Amount>
           <Grazed>false</Grazed>
           <LivestockType>3</LivestockType>
@@ -434,8 +670,8 @@
         </itemFed>
         <itemFed>
           <Identity>23</Identity>
-          <FeedCode>263</FeedCode>
-          <Name>Maize stillage</Name>
+          <FeedCode>593</FeedCode>
+          <Name>Maize - silage, middle fodder index</Name>
           <Amount>3.25</Amount>
           <Grazed>false</Grazed>
           <LivestockType>3</LivestockType>
@@ -485,11 +721,11 @@
         </Housing>
       </Livestock>
       <Livestock>
-        <Identity>5</Identity>
+        <Identity>7</Identity>
         <Species_group>1</Species_group>
-        <LivestockType>19</LivestockType>
+        <LivestockType>3</LivestockType>
         <NameOfAnimals>Holstein - calves</NameOfAnimals>
-        <NumberOfAnimals>240.00</NumberOfAnimals>
+        <NumberOfAnimals>40.00</NumberOfAnimals>
         <avgProductionMilk>0</avgProductionMilk>
         <avgProductionMeat>8500</avgProductionMeat>
         <ProductionLevel3>0</ProductionLevel3>
@@ -508,8 +744,8 @@
         </itemFed>
         <itemFed>
           <Identity>5</Identity>
-          <FeedCode>244</FeedCode>
-          <Name>Maize germ</Name>
+          <FeedCode color="red">339</FeedCode>
+          <Name color="green">Maize Grain</Name>
           <Amount>0.280475</Amount>
           <Grazed>false</Grazed>
           <LivestockType>3</LivestockType>

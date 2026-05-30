@@ -47,12 +47,12 @@
       <Description>Apparent activation energy</Description>
     </Eapp>
     <CO2EqCH4>
-      <Value>37.3</Value>
+      <Value>27.2</Value>
       <Units>kg CO2 equivalents/kg CH4-C</Units>
       <Description>CO2 equivalent of CH4-C (100 year)</Description>
     </CO2EqCH4>
     <CO2EqN2O>
-      <Value>416.4</Value>
+      <Value>273</Value>
       <Units>kg CO2 equivalents/kg N2O-N</Units>
       <Description>CO2 equivalent of N2O-N (100 year)</Description>
     </CO2EqN2O>

@@ -236,10 +236,10 @@ public class FileInformation
         fileNameOrg = nameOfFile[0];
         fileNameAlt = nameOfFile[1];//name.Split('.')[0] + "Alternative.xml";
         //reading if nessesary
-        ReadingFile(fileNameAlt);
+        //ReadingFile(fileNameAlt);
         ReadingFile(fileNameOrg);
         //choosing the the file from memory
-        ReadingFile(fileNameAlt);
+        //ReadingFile(fileNameAlt);
         ReadingFile(fileNameOrg); 
     }
     //! A normal member, Read file. Taking two arguments.

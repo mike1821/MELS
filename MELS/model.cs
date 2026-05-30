@@ -449,14 +449,13 @@ namespace AnimalChange
                                             }
                                         }
 
-                                        double VS = 0;
                                         for (int i = 0; i < listOfLivestock.Count; i++)
                                         {
                                             livestock anAnimal = listOfLivestock[i];
                                             if (anAnimal.GetisRuminant())
                                             {
                                                 anAnimal.DoRuminant();
-                                                VS += anAnimal.GetVS();
+                                                anAnimal.CalculateVS();
                                                 if ((GlobalVars.Instance.getRunFullModel()) &&
                                                         ((anAnimal.GetpropDMgrazed() > 0) && (maxRotation == 0)))
                                                 {
@@ -467,23 +466,68 @@ namespace AnimalChange
                                             else if (anAnimal.GetspeciesGroup() == 2)
                                             {
                                                 anAnimal.DoPig();
-                                                VS += anAnimal.GetVS();
+                                                anAnimal.CalculateVS();
                                             }
 
                                         }
                                         for (int i = 0; i < listOfHousing.Count; i++)
                                         {
                                             housing ahouse = listOfHousing[i];
-                                            ahouse.DoHousing();
+                                            livestock tempLivestock = ahouse.gettheLivestock();
+                                            if (tempLivestock.GetspeciesGroup() == 2 && tempLivestock.GetLiveStockIdentity() == 1)
+                                            {
+                                                var pregnant = new List<int>() { 7, 8, 9, 10 };
+                                                var nonPregnant = new List<int>() { 11, 12 };
+                                                double percentage = 1;
+                                                if (pregnant.Contains(ahouse.GetHousingType()))
+                                                {
+                                                    percentage = (365 - (tempLivestock.GetFarrowIndex() * 30)) / 365;
+                                                }
+                                                else if (nonPregnant.Contains(ahouse.GetHousingType()))
+                                                {
+                                                    percentage = (tempLivestock.GetFarrowIndex() * 30) / 365;
+                                                }
+                                                ahouse.DoHousing(percentage);
+                                            }
+                                            else
+                                            {
+                                                ahouse.DoHousing();
+                                            }
+
+                                            var test = 0;
                                         }
 
                                         GlobalVars.Instance.theManureExchange = new GlobalVars.theManureExchangeClass();
+                                        var listLiveStockNames = new List<string>();
+                                        double sumCCH4ST = 0;
                                         for (int i = 0; i < listOfManurestores.Count; i++)
                                         {
-                                            manureStore amanurestore2 = listOfManurestores[i];
-                                            amanurestore2.DoManurestore(VS);
-                                        }
 
+                                            manureStore amanurestore2 = listOfManurestores[i];
+                                            housing tempHouse = amanurestore2.GettheHousing();
+                                            livestock tempLivestock = tempHouse.gettheLivestock();
+                                            if(tempLivestock.GetspeciesGroup() == 2 && tempLivestock.GetLiveStockIdentity() == 1)
+                                            {
+                                                var pregnant = new List<int>(){ 7, 8, 9, 10 };
+                                                var nonPregnant = new List<int>() { 11, 12 };
+                                                double percentage = 1;
+                                                if (pregnant.Contains(tempHouse.GetHousingType()))
+                                                {
+                                                    percentage = (365 - (tempLivestock.GetFarrowIndex() * 30)) / 365;
+                                                }
+                                                else if (nonPregnant.Contains(tempHouse.GetHousingType()))
+                                                {
+                                                    percentage = (tempLivestock.GetFarrowIndex() * 30) / 365;
+                                                }
+                                                amanurestore2.DoManurestore(tempLivestock.GetVS(), percentage);
+                                            }
+                                            else
+                                            {
+                                                amanurestore2.DoManurestore(tempLivestock.GetVS());
+                                            }
+                                            sumCCH4ST += amanurestore2.GetCCH4ST();
+                                        }
+                                        Console.WriteLine("CCH4ST=" + sumCCH4ST.ToString());
                                         if (!GlobalVars.Instance.getRunFullModel()) //only called when only the livestock excretion is needed
                                         {
                                             GlobalVars.Instance.CalcAllFeedAndProductsPotential(rotationList);

@@ -3356,6 +3356,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -3501,6 +3505,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -3640,6 +3648,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -3779,6 +3791,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -3929,6 +3945,7 @@
         <Description>true if the livestock are ruminants</Description>
       </isRuminant>
       <isDairy>
+
         <Identity>0</Identity>
         <Value>false</Value>
         <Units>none</Units>
@@ -3940,6 +3957,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -4101,6 +4122,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -4246,6 +4271,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -4391,6 +4420,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -4536,6 +4569,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -4681,6 +4718,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -4826,6 +4867,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -4971,6 +5016,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -5116,6 +5165,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -5261,6 +5314,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -5406,6 +5463,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -5556,6 +5617,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional) 365/85 feedingsdays =0.23 yearslaugther/produced pig (82 kg=113-31kg)&gt; 352=(82 kg/0.23 yearSl-pig)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -5634,6 +5699,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -13759,6 +13828,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -13904,6 +13977,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14043,6 +14120,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14182,6 +14263,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14309,6 +14394,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14436,6 +14525,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14581,6 +14674,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14726,6 +14823,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -14871,6 +14972,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -15016,6 +15121,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -15161,6 +15270,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -15306,6 +15419,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -15451,6 +15568,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -15596,6 +15717,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -15735,6 +15860,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -23677,6 +23806,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -23822,6 +23955,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -23961,6 +24098,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24100,6 +24241,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24227,6 +24372,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24354,6 +24503,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24499,6 +24652,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24644,6 +24801,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24789,6 +24950,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -24934,6 +25099,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -25079,6 +25248,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -25224,6 +25397,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -25369,6 +25546,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -25514,6 +25695,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -25653,6 +25838,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -33106,6 +33295,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -33251,6 +33444,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -33390,6 +33587,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -33529,6 +33730,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -33656,6 +33861,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -33783,6 +33992,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -33929,6 +34142,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34074,6 +34291,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34219,6 +34440,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34364,6 +34589,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34509,6 +34738,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34654,6 +34887,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34799,6 +35036,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -34944,6 +35185,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -35089,6 +35334,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -35228,6 +35477,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -42914,6 +43167,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43059,6 +43316,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43198,6 +43459,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43337,6 +43602,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43464,6 +43733,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43591,6 +43864,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43736,6 +44013,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -43881,6 +44162,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44026,6 +44311,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44171,6 +44460,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44316,6 +44609,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44461,6 +44758,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44606,6 +44907,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44751,6 +45056,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -44890,6 +45199,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -52337,6 +52650,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -52482,6 +52799,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -52627,6 +52948,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -52772,6 +53097,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -52905,6 +53234,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53038,6 +53371,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53183,6 +53520,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53322,6 +53663,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53467,6 +53812,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53612,6 +53961,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53757,6 +54110,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -53902,6 +54259,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -54047,6 +54408,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -54192,6 +54557,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -61426,6 +61795,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -61571,6 +61944,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -61716,6 +62093,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -61861,6 +62242,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -62006,6 +62391,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -62151,6 +62540,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -62296,6 +62689,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -62441,6 +62838,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -69763,6 +70164,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -69914,6 +70319,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70059,6 +70468,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70204,6 +70617,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70337,6 +70754,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70470,6 +70891,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70621,6 +71046,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70772,6 +71201,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -70923,6 +71356,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -71074,6 +71511,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -71225,6 +71666,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -71376,6 +71821,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -71527,6 +71976,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -71678,6 +72131,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -79238,6 +79695,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -79383,6 +79844,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -79522,6 +79987,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -79661,6 +80130,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -79788,6 +80261,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -79915,6 +80392,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80060,6 +80541,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80205,6 +80690,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80350,6 +80839,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80495,6 +80988,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80640,6 +81137,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80785,6 +81286,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -80930,6 +81435,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -81075,6 +81584,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -88237,6 +88750,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -88382,6 +88899,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -88521,6 +89042,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -88660,6 +89185,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -88787,6 +89316,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -88914,6 +89447,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89059,6 +89596,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89204,6 +89745,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89349,6 +89894,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89494,6 +90043,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89639,6 +90192,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89784,6 +90341,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -89929,6 +90490,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -90074,6 +90639,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -91479,7 +92048,7 @@
         <Units>none</Units>
       </MCF>
       <EFNH3storageIPCC>
-        <Value color="green">0.33</Value>
+        <Value color="green">0.425</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -92165,7 +92734,7 @@
         <Units>None</Units>
       </PropGasCapture>
       <EFNH3storageIPCC>
-        <Value color="green">0.33</Value>
+        <Value color="green">0.425</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -94485,7 +95054,7 @@
     </Month>
     <Month>
       <Identity>6</Identity>
-      <Name>June</Name>
+      <Name color="green">June</Name>
       <Description>Monthly mean weather data</Description>
       <AirTemperature>
         <Units>Celsius</Units>
@@ -94721,6 +95290,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -94860,6 +95433,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -94999,6 +95576,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95138,6 +95719,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95277,6 +95862,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95416,6 +96005,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95555,6 +96148,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95694,6 +96291,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95839,6 +96440,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -95978,6 +96583,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value>2.5</Value>
@@ -96111,6 +96720,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -96256,6 +96869,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -96401,6 +97018,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -96546,6 +97167,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -96691,6 +97316,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -96830,6 +97459,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -98181,7 +98814,7 @@
         <Units>none</Units>
       </MCF>
       <EFNH3storageIPCC>
-        <Value color="green">0.33</Value>
+        <Value color="green">0.425</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -98867,7 +99500,7 @@
         <Units>None</Units>
       </PropGasCapture>
       <EFNH3storageIPCC>
-        <Value color="green">0.33</Value>
+        <Value color="green">0.425</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -100667,6 +101300,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -100812,6 +101449,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -100957,6 +101598,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -101102,6 +101747,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -101247,6 +101896,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -101392,6 +102045,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -101537,6 +102194,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -101682,6 +102343,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -103405,6 +104070,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -103550,6 +104219,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -103695,6 +104368,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -103840,6 +104517,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -103984,6 +104665,10 @@
           <Units>kg</Units>
           <Description>Mean live weight of livestock (optional)</Description>
         </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
         <mu_base>
           <Identity>0</Identity>
           <Value color="red">2.5</Value>
@@ -104130,6 +104815,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -104275,6 +104964,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -104420,6 +105113,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -104565,6 +105262,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -104708,6 +105409,10 @@
             <Units>kg</Units>
             <Description>Mean live weight of livestock (optional)</Description>
           </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
           <mu_base>
             <Identity>0</Identity>
             <Value color="red">2.5</Value>
@@ -104854,6 +105559,10 @@
           <Units>kg</Units>
           <Description>Mean live weight of livestock (optional)</Description>
         </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
         <mu_base>
           <Identity>0</Identity>
           <Value color="red">2.5</Value>
@@ -105047,6 +105756,10 @@
           <Units>kg</Units>
           <Description>Mean live weight of livestock (optional)</Description>
         </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
         <mu_base>
           <Identity>0</Identity>
           <Value color="red">2.5</Value>
@@ -105185,6 +105898,10 @@
             <Units>kg</Units>
             <Description>Mean live weight of livestock (optional)</Description>
           </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
           <mu_base>
             <Identity>0</Identity>
             <Value color="red">2.5</Value>
@@ -109824,6 +110541,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -109969,6 +110690,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -110108,6 +110833,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -110247,6 +110976,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -110408,6 +111141,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -110569,6 +111306,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -110714,6 +111455,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -110859,6 +111604,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111004,6 +111753,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111149,6 +111902,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111294,6 +112051,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111439,6 +112200,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111584,6 +112349,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111729,6 +112498,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -111874,6 +112647,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -112024,6 +112801,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional) 365/85 feedingsdays =0.23 yearslaugther/produced pig (82 kg=113-31kg)&gt; 352=(82 kg/0.23 yearSl-pig)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -112102,6 +112883,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -119732,7 +120517,7 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">-0.63</Value>
+        <Value color="green">-2.4</Value>
       </AirTemperature>
       <DroughtIndex>
         <Units>None</Units>
@@ -119742,12 +120527,12 @@
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">35.95</Value>
+        <Value color="green">50.3</Value>
       </Precipitation>
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.3333</Value>
+        <Value color="green">0.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119757,12 +120542,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">1.5</Value>
+        <Value color="green">-2.7</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">30.8</Value>
+        <Value color="green">31.4</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119772,7 +120557,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.6666</Value>
+        <Value color="green">0.4</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119782,12 +120567,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">4.73</Value>
+        <Value color="green">3.5</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">33.78</Value>
+        <Value color="green">23.2</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119797,7 +120582,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">1.3166</Value>
+        <Value color="green">1.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119807,12 +120592,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">9.2</Value>
+        <Value color="green">7.1</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">29.83</Value>
+        <Value color="green">38.4</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119822,7 +120607,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">2.6833</Value>
+        <Value color="green">2.1</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119832,12 +120617,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">13.78</Value>
+        <Value color="green">12.3</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">54.3</Value>
+        <Value color="green">68</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119847,7 +120632,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">3.3166</Value>
+        <Value color="green">2.9</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119857,12 +120642,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">17.97</Value>
+        <Value color="green">19.9</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">63.15</Value>
+        <Value color="green">59.5</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119872,7 +120657,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">4.1</Value>
+        <Value color="green">4.7</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119882,12 +120667,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">19.05</Value>
+        <Value color="green">21.4</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">84.93</Value>
+        <Value color="green">91.4</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119897,7 +120682,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">4.05</Value>
+        <Value color="green">4.3</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119907,12 +120692,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">19.88</Value>
+        <Value color="green">17.6</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">56.77</Value>
+        <Value color="green">128.7</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119922,7 +120707,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">3.7</Value>
+        <Value color="green">2.8</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119932,12 +120717,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">15.02</Value>
+        <Value color="green">14.5</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">54.82</Value>
+        <Value color="green">44.7</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119947,7 +120732,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">2.2166</Value>
+        <Value color="green">2.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119957,12 +120742,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">9.72</Value>
+        <Value color="green">9.8</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">63.77</Value>
+        <Value color="green">20.7</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119972,7 +120757,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">1.1</Value>
+        <Value color="green">1.3</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -119982,12 +120767,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">4.57</Value>
+        <Value color="green">4.9</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">39.37</Value>
+        <Value color="green">44.3</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -119997,7 +120782,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.4833</Value>
+        <Value color="green">0.5</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -120007,12 +120792,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">3.53</Value>
+        <Value color="green">-1.4</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">39.12</Value>
+        <Value color="green">35.8</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -120022,7 +120807,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.3666</Value>
+        <Value color="green">0.3</Value>
       </PotentialEvapoTrans>
     </Month>
     <GrazingMidpoint>
@@ -120082,6 +120867,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -120227,6 +121016,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -120366,6 +121159,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -120505,6 +121302,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.22</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -120666,6 +121467,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -120827,6 +121632,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -120972,6 +121781,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121117,6 +121930,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121262,6 +122079,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121407,6 +122228,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121552,6 +122377,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121697,6 +122526,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121842,6 +122675,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -121987,6 +122824,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -122132,6 +122973,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -122282,6 +123127,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional) 365/85 feedingsdays =0.23 yearslaugther/produced pig (82 kg=113-31kg)&gt; 352=(82 kg/0.23 yearSl-pig)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -122360,6 +123209,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -122455,6 +123308,292 @@
         <Units>-</Units>
         <Description>Proportion of livestock dying on the farm</Description>
       </Mortality>
+      <nitrateEfficiency>
+        <Identity>0</Identity>
+        <Value>0.8</Value>
+        <Units>kg methane oxidized per kg nitrate</Units>
+        <Description>efficiency of nitrate in feed in reducing methane emissions</Description>
+      </nitrateEfficiency>
+      <Bo>
+        <Identity>0</Identity>
+        <Value>0.18</Value>
+        <Units>cubic metres methane per kg volatile solids</Units>
+        <Description>IPCC methane factor</Description>
+      </Bo>
+    </Livestock>
+     <Livestock>
+      <Identity>18</Identity>
+      <Description>Details of livestock</Description>
+      <Name>Holstein types - Dry period</Name>
+      <SpeciesGroup>
+        <Identity>0</Identity>
+        <Value>1</Value>
+        <Description>To which species group livestock belongs (1 = cattle, 2 = pigs)</Description>
+      </SpeciesGroup>
+      <efficiencyProteinMilk>
+        <Identity>0</Identity>
+        <Value>0.7</Value>
+        <Description>f</Description>
+      </efficiencyProteinMilk>
+      <LivestockType>
+        <Identity>0</Identity>
+        <Value>2</Value>
+        <Description>Subdivision of species group</Description>
+      </LivestockType>
+      <isRuminant>
+        <Identity>0</Identity>
+        <Value color="green">true</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are ruminants</Description>
+      </isRuminant>
+      <isDairy>
+        <Identity>0</Identity>
+        <Value>false</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are dairy animals</Description>
+      </isDairy>
+      <Liveweight>
+        <Identity>0</Identity>
+        <Value color="green">550</Value>
+        <Units>kg</Units>
+        <Description>Mean live weight of livestock (optional)</Description>
+      </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
+      <mu_base>
+        <Identity>0</Identity>
+        <Value color="red">2.5</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Energy intake below which there is no reduction in utilisation of energy</Description>
+      </mu_base>
+      <mu_b>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Rate of reduction in energy utilisation with increasing energy intake</Description>
+      </mu_b>
+      <milkCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in milk</Description>
+      </milkCconc>
+      <milkNconc>
+        <Identity>0</Identity>
+        <Value color="green">0.00556</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in milk</Description>
+      </milkNconc>
+      <growthNconc>
+        <Identity>0</Identity>
+        <Value color="red">0.026</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in animal growth</Description>
+      </growthNconc>
+      <growthCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.232</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in animal growth</Description>
+      </growthCconc>
+      <maintenanceEnergyCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1.4</Value>
+        <Units>none</Units>
+        <Description>Coefficient in calculation of maintenance energy requirement</Description>
+      </maintenanceEnergyCoeff>
+      <growthEnergyDemandCoeff>
+        <Identity>0</Identity>
+        <Value color="red">23.0</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit growth</Description>
+      </growthEnergyDemandCoeff>
+      <milkAdjustmentCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit of milk produced</Description>
+      </milkAdjustmentCoeff>
+      <urineProp>
+        <Identity>0</Identity>
+        <Value color="red">0.04</Value>
+        <Units>kg/kg</Units>
+        <Description>Proportion of carbon excreted in urine</Description>
+      </urineProp>
+      <weightGainDairy>
+        <Identity>0</Identity>
+        <Value>10.0</Value>
+        <Units>kg</Units>
+        <Description>Weight gain of dairy animals</Description>
+      </weightGainDairy>
+      <HousedDuringGrazing>
+        <Value color="green">false</Value>
+        <Units>None</Units>
+        <Description>Is true if animals are housing during part of the day when grazed</Description>
+      </HousedDuringGrazing>
+      <Age>
+        <Identity>0</Identity>
+        <Value color="green">1</Value>
+        <Units>years</Units>
+        <Description>Mean age of livestock</Description>
+      </Age>
+      <Mortality>
+        <Identity>0</Identity>
+        <Value color="green">0.0</Value>
+        <Units>-</Units>
+        <Description>Proportion of livestock dying on the farm</Description>
+      </Mortality>
+      <entericTier2MCF>
+        <Identity>0</Identity>
+        <Value color="green">0.06</Value>
+        <Units>kg methane per MJ energy intake</Units>
+        <Description>Methan conversion factor</Description>
+      </entericTier2MCF>
+      <nitrateEfficiency>
+        <Identity>0</Identity>
+        <Value>0.8</Value>
+        <Units>kg methane oxidized per kg nitrate</Units>
+        <Description>efficiency of nitrate in feed in reducing methane emissions</Description>
+      </nitrateEfficiency>
+      <Bo>
+        <Identity>0</Identity>
+        <Value>0.18</Value>
+        <Units>cubic metres methane per kg volatile solids</Units>
+        <Description>IPCC methane factor</Description>
+      </Bo>
+    </Livestock>
+    <Livestock>
+      <Identity>19</Identity>
+      <Description>Details of livestock</Description>
+      <Name>Holstein types - bulls</Name>
+      <SpeciesGroup>
+        <Identity>0</Identity>
+        <Value>1</Value>
+        <Description>To which species group livestock belongs (1 = cattle, 2 = pigs)</Description>
+      </SpeciesGroup>
+      <efficiencyProteinMilk>
+        <Identity>0</Identity>
+        <Value>0.7</Value>
+        <Description>f</Description>
+      </efficiencyProteinMilk>
+      <LivestockType>
+        <Identity>0</Identity>
+        <Value>2</Value>
+        <Description>Subdivision of species group</Description>
+      </LivestockType>
+      <isRuminant>
+        <Identity>0</Identity>
+        <Value color="green">true</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are ruminants</Description>
+      </isRuminant>
+      <isDairy>
+        <Identity>0</Identity>
+        <Value>false</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are dairy animals</Description>
+      </isDairy>
+      <Liveweight>
+        <Identity>0</Identity>
+        <Value color="green">700</Value>
+        <Units>kg/kg</Units>
+        <Description>Mean live weight of livestock (optional)</Description>
+      </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
+      <mu_base>
+        <Identity>0</Identity>
+        <Value color="red">2.5</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Energy intake below which there is no reduction in utilisation of energy</Description>
+      </mu_base>
+      <mu_b>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Rate of reduction in energy utilisation with increasing energy intake</Description>
+      </mu_b>
+      <milkCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in milk</Description>
+      </milkCconc>
+      <milkNconc>
+        <Identity>0</Identity>
+        <Value color="green">0.00556</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in milk</Description>
+      </milkNconc>
+      <growthNconc>
+        <Identity>0</Identity>
+        <Value color="red">0.026</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in animal growth</Description>
+      </growthNconc>
+      <growthCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.232</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in animal growth</Description>
+      </growthCconc>
+      <maintenanceEnergyCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1.4</Value>
+        <Units>none</Units>
+        <Description>Coefficient in calculation of maintenance energy requirement</Description>
+      </maintenanceEnergyCoeff>
+      <growthEnergyDemandCoeff>
+        <Identity>0</Identity>
+        <Value color="red">23.0</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit growth</Description>
+      </growthEnergyDemandCoeff>
+      <milkAdjustmentCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit of milk produced</Description>
+      </milkAdjustmentCoeff>
+      <urineProp>
+        <Identity>0</Identity>
+        <Value color="red">0.04</Value>
+        <Units>kg/kg</Units>
+        <Description>Proportion of carbon excreted in urine</Description>
+      </urineProp>
+      <weightGainDairy>
+        <Identity>0</Identity>
+        <Value>10.0</Value>
+        <Units>kg</Units>
+        <Description>Weight gain of dairy animals</Description>
+      </weightGainDairy>
+      <HousedDuringGrazing>
+        <Value color="green">false</Value>
+        <Units>None</Units>
+        <Description>Is true if animals are housing during part of the day when grazed</Description>
+      </HousedDuringGrazing>
+      <Age>
+        <Identity>0</Identity>
+        <Value color="green">3</Value>
+        <Units>years</Units>
+        <Description>Mean age of livestock</Description>
+      </Age>
+      <Mortality>
+        <Identity>0</Identity>
+        <Value color="green">0.0</Value>
+        <Units>-</Units>
+        <Description>Proportion of livestock dying on the farm</Description>
+      </Mortality>
+      <entericTier2MCF>
+        <Identity>0</Identity>
+        <Value color="green">0.065</Value>
+        <Units>kg methane per MJ energy intake</Units>
+        <Description>Methan conversion factor</Description>
+      </entericTier2MCF>
       <nitrateEfficiency>
         <Identity>0</Identity>
         <Value>0.8</Value>
@@ -122729,7 +123868,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.151</Value>
+        <Value>0.12</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -122777,7 +123916,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.35</Value>
+        <Value>0.27</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -122825,7 +123964,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.35</Value>
+        <Value>0.27</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -122873,7 +124012,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.35</Value>
+        <Value>0.27</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -122969,7 +124108,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.35</Value>
+        <Value>0.27</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -123017,7 +124156,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.35</Value>
+        <Value>0.27</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -123666,12 +124805,12 @@
         <Units>None</Units>
       </PropGasCapture>
       <EFNH3storageIPCC>
-        <Value color="green">0.15</Value>
+        <Value color="green">0.1501</Value>
         <Units>kg ammonia N/kg ammonium in storage</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor nonIPCC system</Description>
       </EFNH3storageRef>
@@ -123756,7 +124895,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -123776,7 +124915,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.11</Value>
+        <Value color="green">0.1101</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -123851,13 +124990,13 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
       <MCF>
         <Description>methane conversion factor</Description>
-        <Value color="green">0.02</Value>
+        <Value color="green">0.26</Value>
         <Units>none</Units>
       </MCF>
       <AWMSEast>
@@ -123871,7 +125010,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.32</Value>
+        <Value color="green">0.33</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -123946,7 +125085,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -123966,7 +125105,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.29</Value>
+        <Value color="green">0.30</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -124041,7 +125180,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -124061,7 +125200,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.754</Value>
+        <Value color="green">0.7541</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -124136,7 +125275,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -124156,7 +125295,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.499</Value>
+        <Value color="green">0.509</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -124236,12 +125375,12 @@
         <Units>None</Units>
       </PropGasCapture>
       <EFNH3storageIPCC>
-        <Value color="green">0.085</Value>
+        <Value color="green">0.0851</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor nonIPCC system</Description>
       </EFNH3storageRef>
@@ -124326,7 +125465,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -124346,7 +125485,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.14</Value>
+        <Value color="green">0.15</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -124421,7 +125560,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.256</Value>
+        <Value color="red">0.2561</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -124441,7 +125580,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.251</Value>
+        <Value color="green">0.2511</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -124516,7 +125655,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.01</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -124536,7 +125675,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.349</Value>
+        <Value color="green">0.359</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -125132,7 +126271,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.037</Value>
+        <Value color="red">0.0371</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -125152,7 +126291,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.037</Value>
+        <Value color="green">0.0371</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -125323,7 +126462,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -125343,7 +126482,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.232</Value>
+        <Value color="green">0.242</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -130147,7 +131286,7 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">2.25</Value>
+        <Value color="green">9.3</Value>
       </AirTemperature>
       <DroughtIndex>
         <Units>None</Units>
@@ -130157,12 +131296,12 @@
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">47</Value>
+        <Value color="green">142.7</Value>
       </Precipitation>
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.38</Value>
+        <Value color="green">1.3</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130172,12 +131311,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">4.95</Value>
+        <Value color="green">9.6</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">46</Value>
+        <Value color="green">142.7</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130187,7 +131326,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.69</Value>
+        <Value color="green">1.7</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130197,12 +131336,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">9.45</Value>
+        <Value color="green">9.7</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">65</Value>
+        <Value color="green">68.2</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130212,7 +131351,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">1.43</Value>
+        <Value color="green">2.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130222,12 +131361,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">13.95</Value>
+        <Value color="green">13.5</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">90</Value>
+        <Value color="green">28.1</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130237,7 +131376,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">2.33</Value>
+        <Value color="green">3.1</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130247,12 +131386,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">18.45</Value>
+        <Value color="green">19.5</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">73</Value>
+        <Value color="green">14.6</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130262,7 +131401,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">3.28</Value>
+        <Value color="green">4.6</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130272,12 +131411,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">22.35</Value>
+        <Value color="green">22.4</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">69</Value>
+        <Value color="green">28.3</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130287,7 +131426,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">4.22</Value>
+        <Value color="green">5.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130297,12 +131436,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">24.9</Value>
+        <Value color="green">25.9</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">49</Value>
+        <Value color="green">7.2</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130312,7 +131451,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">4.66</Value>
+        <Value color="green">6.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130322,17 +131461,17 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">24.5</Value>
+        <Value color="green">26.7</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">52</Value>
+        <Value color="green">9.7</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
         <Description>Index 0 to 1 of drought (0 = none, 1 = severe)</Description>
-        <Value color="green">0.8</Value>
+        <Value color="green">5.9</Value>
       </DroughtIndex>
       <PotentialEvapoTrans>
         <Units>mm</Units>
@@ -130347,12 +131486,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">21.25</Value>
+        <Value color="green">22</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">53</Value>
+        <Value color="green">16</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130362,7 +131501,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">2.8</Value>
+        <Value color="green">4.1</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130372,12 +131511,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">15.65</Value>
+        <Value color="green">16.4</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">76</Value>
+        <Value color="green">116.5</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130387,7 +131526,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">1.41</Value>
+        <Value color="green">2.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130397,12 +131536,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">12.55</Value>
+        <Value color="green">14.5</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">101</Value>
+        <Value color="green">68.2</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130412,7 +131551,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">1.01</Value>
+        <Value color="green">1.6</Value>
       </PotentialEvapoTrans>
     </Month>
     <Month>
@@ -130422,12 +131561,12 @@
       <AirTemperature>
         <Units>Celsius</Units>
         <Description>Average monthly air temperature 2 metres above ground</Description>
-        <Value color="green">4.6</Value>
+        <Value color="green">10</Value>
       </AirTemperature>
       <Precipitation>
         <Units>mm</Units>
         <Description>Average monthly precipitation</Description>
-        <Value color="green">83</Value>
+        <Value color="green">133.9</Value>
       </Precipitation>
       <DroughtIndex>
         <Units>None</Units>
@@ -130437,7 +131576,7 @@
       <PotentialEvapoTrans>
         <Units>mm</Units>
         <Description>Average daily evapotranspiration for the month</Description>
-        <Value color="green">0.43</Value>
+        <Value color="green">1.2</Value>
       </PotentialEvapoTrans>
     </Month>
     <GrazingMidpoint>
@@ -130497,6 +131636,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -130642,6 +131785,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -130781,6 +131928,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -130920,6 +132071,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.22</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -131081,6 +132236,10 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.22</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
@@ -131242,6 +132401,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -131387,6 +132550,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -131532,6 +132699,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -131677,6 +132848,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -131822,6 +132997,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -131967,6 +133146,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -132112,6 +133295,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -132257,6 +133444,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -132402,6 +133593,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">2.5</Value>
@@ -132547,12 +133742,16 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
         <Startweight>
           <Identity>0</Identity>
-          <Value color="green">7</Value>
+          <Value color="green">0.85</Value>
           <Units>kg</Units>
           <Description>Liveweight at start of production cycle</Description>
         </Startweight>
@@ -132564,7 +133763,7 @@
         </Endweight>
         <Duration>
           <Identity>0</Identity>
-          <Value color="green">40</Value>
+          <Value color="green">70</Value>
           <Units>Days</Units>
           <Description>Duration of production cycle</Description>
         </Duration>
@@ -132697,18 +133896,22 @@
         <Units>kg/kg</Units>
         <Description>Mean live weight of livestock (optional) 365/85 feedingsdays =0.23 yearslaugther/produced pig (82 kg=113-31kg)&gt; 352=(82 kg/0.23 yearSl-pig)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <ProductionCycle>
         <Identity>0</Identity>
         <Description>Details of production for livestock types where growth rate is input</Description>
         <Startweight>
           <Identity>0</Identity>
-          <Value color="green">31</Value>
+          <Value color="green">30</Value>
           <Units>kg</Units>
           <Description>Liveweight at start of production cycle</Description>
         </Startweight>
         <Endweight>
           <Identity>0</Identity>
-          <Value color="green">113</Value>
+          <Value color="green">110</Value>
           <Units>kg</Units>
           <Description>Live weight at end of production cycle</Description>
         </Endweight>
@@ -132737,6 +133940,18 @@
         <Units>kg/kg</Units>
         <Description>Concentration of nitrogen in animal growth</Description>
       </growthNconc>
+       <entericTier2MCF>
+        <Identity>0</Identity>
+        <Value color="green">0.001</Value>
+        <Units>kg methane per MJ energy intake</Units>
+        <Description>Methane conversion factor</Description>
+      </entericTier2MCF>
+      <Bo>
+        <Identity>0</Identity>
+        <Value>0.45</Value>
+        <Units>cubic metres methane per kg volatile solids</Units>
+        <Description>IPCC methane factor</Description>
+      </Bo>
     </Livestock>
     <Livestock>
       <Identity>17</Identity>
@@ -132775,6 +133990,10 @@
         <Units>kg</Units>
         <Description>Mean live weight of livestock (optional)</Description>
       </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
       <mu_base>
         <Identity>0</Identity>
         <Value color="red">0.25</Value>
@@ -132870,6 +134089,292 @@
         <Units>-</Units>
         <Description>Proportion of livestock dying on the farm</Description>
       </Mortality>
+      <nitrateEfficiency>
+        <Identity>0</Identity>
+        <Value>0.8</Value>
+        <Units>kg methane oxidized per kg nitrate</Units>
+        <Description>efficiency of nitrate in feed in reducing methane emissions</Description>
+      </nitrateEfficiency>
+      <Bo>
+        <Identity>0</Identity>
+        <Value>0.18</Value>
+        <Units>cubic metres methane per kg volatile solids</Units>
+        <Description>IPCC methane factor</Description>
+      </Bo>
+    </Livestock>
+    <Livestock>
+      <Identity>18</Identity>
+      <Description>Details of livestock</Description>
+      <Name>Holstein types - Dry period</Name>
+      <SpeciesGroup>
+        <Identity>0</Identity>
+        <Value>1</Value>
+        <Description>To which species group livestock belongs (1 = cattle, 2 = pigs)</Description>
+      </SpeciesGroup>
+      <efficiencyProteinMilk>
+        <Identity>0</Identity>
+        <Value>0.7</Value>
+        <Description>f</Description>
+      </efficiencyProteinMilk>
+      <LivestockType>
+        <Identity>0</Identity>
+        <Value>2</Value>
+        <Description>Subdivision of species group</Description>
+      </LivestockType>
+      <isRuminant>
+        <Identity>0</Identity>
+        <Value color="green">true</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are ruminants</Description>
+      </isRuminant>
+      <isDairy>
+        <Identity>0</Identity>
+        <Value>false</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are dairy animals</Description>
+      </isDairy>
+      <Liveweight>
+        <Identity>0</Identity>
+        <Value color="green">550</Value>
+        <Units>kg</Units>
+        <Description>Mean live weight of livestock (optional)</Description>
+      </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
+      <mu_base>
+        <Identity>0</Identity>
+        <Value color="red">2.5</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Energy intake below which there is no reduction in utilisation of energy</Description>
+      </mu_base>
+      <mu_b>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Rate of reduction in energy utilisation with increasing energy intake</Description>
+      </mu_b>
+      <milkCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in milk</Description>
+      </milkCconc>
+      <milkNconc>
+        <Identity>0</Identity>
+        <Value color="green">0.00556</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in milk</Description>
+      </milkNconc>
+      <growthNconc>
+        <Identity>0</Identity>
+        <Value color="red">0.026</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in animal growth</Description>
+      </growthNconc>
+      <growthCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.232</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in animal growth</Description>
+      </growthCconc>
+      <maintenanceEnergyCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1.4</Value>
+        <Units>none</Units>
+        <Description>Coefficient in calculation of maintenance energy requirement</Description>
+      </maintenanceEnergyCoeff>
+      <growthEnergyDemandCoeff>
+        <Identity>0</Identity>
+        <Value color="red">23.0</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit growth</Description>
+      </growthEnergyDemandCoeff>
+      <milkAdjustmentCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit of milk produced</Description>
+      </milkAdjustmentCoeff>
+      <urineProp>
+        <Identity>0</Identity>
+        <Value color="red">0.04</Value>
+        <Units>kg/kg</Units>
+        <Description>Proportion of carbon excreted in urine</Description>
+      </urineProp>
+      <weightGainDairy>
+        <Identity>0</Identity>
+        <Value>10.0</Value>
+        <Units>kg</Units>
+        <Description>Weight gain of dairy animals</Description>
+      </weightGainDairy>
+      <HousedDuringGrazing>
+        <Value color="green">false</Value>
+        <Units>None</Units>
+        <Description>Is true if animals are housing during part of the day when grazed</Description>
+      </HousedDuringGrazing>
+      <Age>
+        <Identity>0</Identity>
+        <Value color="green">1</Value>
+        <Units>years</Units>
+        <Description>Mean age of livestock</Description>
+      </Age>
+      <Mortality>
+        <Identity>0</Identity>
+        <Value color="green">0.0</Value>
+        <Units>-</Units>
+        <Description>Proportion of livestock dying on the farm</Description>
+      </Mortality>
+      <entericTier2MCF>
+        <Identity>0</Identity>
+        <Value color="green">0.06</Value>
+        <Units>kg methane per MJ energy intake</Units>
+        <Description>Methan conversion factor</Description>
+      </entericTier2MCF>
+      <nitrateEfficiency>
+        <Identity>0</Identity>
+        <Value>0.8</Value>
+        <Units>kg methane oxidized per kg nitrate</Units>
+        <Description>efficiency of nitrate in feed in reducing methane emissions</Description>
+      </nitrateEfficiency>
+      <Bo>
+        <Identity>0</Identity>
+        <Value>0.18</Value>
+        <Units>cubic metres methane per kg volatile solids</Units>
+        <Description>IPCC methane factor</Description>
+      </Bo>
+    </Livestock>
+    <Livestock>
+      <Identity>19</Identity>
+      <Description>Details of livestock</Description>
+      <Name>Holstein types - bulls</Name>
+      <SpeciesGroup>
+        <Identity>0</Identity>
+        <Value>1</Value>
+        <Description>To which species group livestock belongs (1 = cattle, 2 = pigs)</Description>
+      </SpeciesGroup>
+      <efficiencyProteinMilk>
+        <Identity>0</Identity>
+        <Value>0.7</Value>
+        <Description>f</Description>
+      </efficiencyProteinMilk>
+      <LivestockType>
+        <Identity>0</Identity>
+        <Value>2</Value>
+        <Description>Subdivision of species group</Description>
+      </LivestockType>
+      <isRuminant>
+        <Identity>0</Identity>
+        <Value color="green">true</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are ruminants</Description>
+      </isRuminant>
+      <isDairy>
+        <Identity>0</Identity>
+        <Value>false</Value>
+        <Units>none</Units>
+        <Description>true if the livestock are dairy animals</Description>
+      </isDairy>
+      <Liveweight>
+        <Identity>0</Identity>
+        <Value color="green">700</Value>
+        <Units>kg/kg</Units>
+        <Description>Mean live weight of livestock (optional)</Description>
+      </Liveweight>
+<FarrowIndex>
+  <Identity>0</Identity>
+  <Value color="green">2.4</Value>
+</FarrowIndex>
+      <mu_base>
+        <Identity>0</Identity>
+        <Value color="red">2.5</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Energy intake below which there is no reduction in utilisation of energy</Description>
+      </mu_base>
+      <mu_b>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>Proportion per unit of energy intake, normalised by maintenance energy demand</Units>
+        <Description>Rate of reduction in energy utilisation with increasing energy intake</Description>
+      </mu_b>
+      <milkCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.05</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in milk</Description>
+      </milkCconc>
+      <milkNconc>
+        <Identity>0</Identity>
+        <Value color="green">0.00556</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in milk</Description>
+      </milkNconc>
+      <growthNconc>
+        <Identity>0</Identity>
+        <Value color="red">0.026</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of nitrogen in animal growth</Description>
+      </growthNconc>
+      <growthCconc>
+        <Identity>0</Identity>
+        <Value color="red">0.232</Value>
+        <Units>kg/kg</Units>
+        <Description>Concentration of carbon in animal growth</Description>
+      </growthCconc>
+      <maintenanceEnergyCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1.4</Value>
+        <Units>none</Units>
+        <Description>Coefficient in calculation of maintenance energy requirement</Description>
+      </maintenanceEnergyCoeff>
+      <growthEnergyDemandCoeff>
+        <Identity>0</Identity>
+        <Value color="red">23.0</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit growth</Description>
+      </growthEnergyDemandCoeff>
+      <milkAdjustmentCoeff>
+        <Identity>0</Identity>
+        <Value color="red">1</Value>
+        <Units>MJ/kg</Units>
+        <Description>Energy requirement per unit of milk produced</Description>
+      </milkAdjustmentCoeff>
+      <urineProp>
+        <Identity>0</Identity>
+        <Value color="red">0.04</Value>
+        <Units>kg/kg</Units>
+        <Description>Proportion of carbon excreted in urine</Description>
+      </urineProp>
+      <weightGainDairy>
+        <Identity>0</Identity>
+        <Value>10.0</Value>
+        <Units>kg</Units>
+        <Description>Weight gain of dairy animals</Description>
+      </weightGainDairy>
+      <HousedDuringGrazing>
+        <Value color="green">false</Value>
+        <Units>None</Units>
+        <Description>Is true if animals are housing during part of the day when grazed</Description>
+      </HousedDuringGrazing>
+      <Age>
+        <Identity>0</Identity>
+        <Value color="green">3</Value>
+        <Units>years</Units>
+        <Description>Mean age of livestock</Description>
+      </Age>
+      <Mortality>
+        <Identity>0</Identity>
+        <Value color="green">0.0</Value>
+        <Units>-</Units>
+        <Description>Proportion of livestock dying on the farm</Description>
+      </Mortality>
+      <entericTier2MCF>
+        <Identity>0</Identity>
+        <Value color="green">0.065</Value>
+        <Units>kg methane per MJ energy intake</Units>
+        <Description>Methan conversion factor</Description>
+      </entericTier2MCF>
       <nitrateEfficiency>
         <Identity>0</Identity>
         <Value>0.8</Value>
@@ -133144,7 +134649,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.12</Value>
+        <Value>0.187</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -133240,7 +134745,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.15</Value>
+        <Value>0.272</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -133384,7 +134889,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.25</Value>
+        <Value>0.272</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -133462,7 +134967,7 @@
     <Housing>
       <Identity>13</Identity>
       <HousingType>13</HousingType>
-      <Name>Pig housing, fully-slatted flooring</Name>
+      <Name>Pig housing, fully-slatted floorings</Name>
       <Description>Details of livestock housing</Description>
       <meanTemp>
         <Value color="green">12.0</Value>
@@ -133480,7 +134985,7 @@
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingRef>
       <EFNH3housingTier2>
-        <Value>0.25</Value>
+        <Value>0.21</Value>
         <Units>kg ammonia N/kg ammonium in housing</Units>
         <Description>Ammonia emission factor for housing</Description>
       </EFNH3housingTier2>
@@ -133985,12 +135490,12 @@
         <Units>None</Units>
       </PropGasCapture>
       <EFNH3storageIPCC>
-        <Value color="green">0.15</Value>
+        <Value color="green">0.1501</Value>
         <Units>kg ammonia N/kg ammonium in storage</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.101</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor nonIPCC system</Description>
       </EFNH3storageRef>
@@ -134061,7 +135566,7 @@
       </meanTemp>
       <Bo>
         <Description>Methane producing capacity</Description>
-        <Value color="green">0.24</Value>
+        <Value color="green">0.45</Value>
         <Units>cubic metres methane/kg volatile solids</Units>
       </Bo>
       <ohmTAN>
@@ -134075,13 +135580,13 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.101</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
       <MCF>
         <Description>methane conversion factor</Description>
-        <Value color="green">0.15</Value>
+        <Value color="green">0.28</Value>
         <Units>none</Units>
       </MCF>
       <AWMSEast>
@@ -134170,13 +135675,13 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
       <MCF>
         <Description>methane conversion factor</Description>
-        <Value color="green">0.04</Value>
+        <Value color="green">0.225</Value>
         <Units>none</Units>
       </MCF>
       <AWMSEast>
@@ -134190,7 +135695,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.14</Value>
+        <Value color="green">0.33</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -134251,7 +135756,7 @@
       </meanTemp>
       <Bo>
         <Description>Methane producing capacity</Description>
-        <Value color="green">0.24</Value>
+        <Value color="green">0.45</Value>
         <Units>cubic metres methane/kg volatile solids</Units>
       </Bo>
       <ohmTAN>
@@ -134265,13 +135770,13 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
       <MCF>
         <Description>methane conversion factor</Description>
-        <Value color="green">0.04</Value>
+        <Value color="green">0.28</Value>
         <Units>none</Units>
       </MCF>
       <AWMSEast>
@@ -134285,17 +135790,17 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.32</Value>
+        <Value color="green">0.425</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
       <EFN2OstorageIPCC>
-        <Value color="green">0.01</Value>
+        <Value color="green">0.002</Value>
         <Units>kg/kg</Units>
         <Description>N2O emission factor IPCC system</Description>
       </EFN2OstorageIPCC>
       <EFN2OstorageRef>
-        <Value color="red">0.01</Value>
+        <Value color="red">0.002</Value>
         <Units>kg/kg</Units>
         <Description>N2O emission factor nonIPCC system</Description>
       </EFN2OstorageRef>
@@ -134360,7 +135865,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.101</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -134380,7 +135885,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.754</Value>
+        <Value color="green">0.7541</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -134455,7 +135960,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -134475,7 +135980,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.499</Value>
+        <Value color="green">0.509</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -134555,12 +136060,12 @@
         <Units>None</Units>
       </PropGasCapture>
       <EFNH3storageIPCC>
-        <Value color="green">0.085</Value>
+        <Value color="green">0.0851</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor nonIPCC system</Description>
       </EFNH3storageRef>
@@ -134645,7 +136150,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.1</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -134665,7 +136170,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.256</Value>
+        <Value color="green">0.266</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -134740,7 +136245,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.01</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -134760,7 +136265,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.251</Value>
+        <Value color="green">0.2511</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -134835,7 +136340,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.01</Value>
+        <Value color="red">0.11</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -134855,7 +136360,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.349</Value>
+        <Value color="green">0.359</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -135451,7 +136956,7 @@
         <Units>None</Units>
       </ohmOrg>
       <EFNH3storageRef>
-        <Value color="red">0.013</Value>
+        <Value color="red">0.1001</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor</Description>
       </EFNH3storageRef>
@@ -135471,7 +136976,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.037</Value>
+        <Value color="green">0.263</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>
@@ -135662,7 +137167,7 @@
         <Units>none</Units>
       </AWMSWest>
       <EFNH3storageIPCC>
-        <Value color="green">0.232</Value>
+        <Value color="green">0.242</Value>
         <Units>kg/kg</Units>
         <Description>Ammonia emission factor IPCC system</Description>
       </EFNH3storageIPCC>

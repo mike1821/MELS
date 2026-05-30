@@ -1,0 +1,3 @@
+Error; N balance at farm scale deviates by more than the permitted margin
+Percentage error = 5.06%
+Absolute error = 11438.876747094968

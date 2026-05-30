@@ -1,0 +1,1892 @@
+Farm
+FarmBalance
+Farm
+Description	Imported livestock feed	Units	kgN/yr	Name	liveFeedImportNfarmnr1_ScenarioNr1FarmBalance_1	Value	78186.7325
+Description	Imported bedding	Units	kgN/yr	Name	importedBeddingNfarmnr1_ScenarioNr1FarmBalance_1	Value	2803.6062
+Description	N fixation	Units	kg N/yr	Name	nFixfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N deposited from atmosphere	Units	kg N/yr	Name	Natmfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N in fertiliser	Units	kg N/yr	Name	nFertfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Imported manure	Units	kgN/yr	Name	manureImportNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N sold in crop products	Units	kg N/yr	Name	Nsoldfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N sold in milk	Units	kg N/yr	Name	Nmilkfarmnr1_ScenarioNr1FarmBalance_1	Value	11174.1095
+Description	N exported in meat	Units	kg N/yr	Name	NGrowthfarmnr1_ScenarioNr1FarmBalance_1	Value	-145.9907
+Description	N in mortalities	Units	kg N/yr	Name	Nmortalitiesfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Exported manure	Units	kgN/yr	Name	manureExportNfarmnr1_ScenarioNr1FarmBalance_1	Value	49770.9733
+Description	Gaseous loss housing	Units	kgN/yr	Name	houseLossNfarmnr1_ScenarioNr1FarmBalance_1	Value	4646.9428
+Description	N lost from processing/stored crop products	Units	kg N/yr	Name	processStorageNlossfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Gaseous loss storage	Units	kgN/yr	Name	storageGaseousLossNfarmnr1_ScenarioNr1FarmBalance_1	Value	14317.4975
+Description	Runoff	Units	kgN/yr	Name	storageRunoffNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Gaseous loss field	Units	kgN/yr	Name	totalFieldNlossesfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Nitrate leaching	Units	kgN/yr	Name	fieldNitrateLeachedNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in mineral N in soil	Units	kgN/yr	Name	changeInMinNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in organic N in soil	Units	kgN/yr	Name	changeSoilNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Herd
+Description	Livestock feed consumed in housing	Units	kgN/yr	Name	NinFeedConsumedInHousingfarmnr1_ScenarioNr1FarmBalance_1	Value	70368.0593
+Description	Grazed	Units	kgN/yr	Name	liveGrazedNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Deposited in housing	Units	kgN/yr	Name	liveToHousingNfarmnr1_ScenarioNr1FarmBalance_1	Value	59339.9404
+Description	Deposited in field	Units	kgN/yr	Name	liveToFieldNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N sold in milk	Units	kg N/yr	Name	Nmilkfarmnr1_ScenarioNr1FarmBalance_1	Value	11174.1095
+Description	N exported in meat	Units	kg N/yr	Name	NGrowthfarmnr1_ScenarioNr1FarmBalance_1	Value	-145.9907
+Description	N in mortalities	Units	kg N/yr	Name	Nmortalitiesfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Efficiency of N use by livestock	Units	-	Name	Nefficiencyfarmnr1_ScenarioNr1FarmBalance_1	Value	0.1567
+housing
+Description	Input from livestock	Units	kgN/yr	Name	houseInFromAnimalsNfarmnr1_ScenarioNr1FarmBalance_1	Value	59339.9404
+Description	Gaseous loss	Units	kgN/yr	Name	houseLossNfarmnr1_ScenarioNr1FarmBalance_1	Value	4646.9428
+Description	Sent to storage	Units	kgN/yr	Name	houseExcretaToStorageNfarmnr1_ScenarioNr1FarmBalance_1	Value	54692.9976
+ManureStorage
+Description	Input from housing manure	Units	kgN/yr	Name	houseExcretaToStorageNfarmnr1_ScenarioNr1FarmBalance_1	Value	54692.9976
+Description	Bedding	Units	kgN/yr	Name	storageFromBeddingNfarmnr1_ScenarioNr1FarmBalance_1	Value	1576.8
+Description	Feed wastage	Units	kgN/yr	Name	storageFromFeedWasteNfarmnr1_ScenarioNr1FarmBalance_1	Value	7818.6733
+Description	Gaseous loss	Units	kgN/yr	Name	storageGaseousLossNfarmnr1_ScenarioNr1FarmBalance_1	Value	14317.4975
+Description	Runoff from storage	Units	kgN/yr	Name	storageRunoffNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Manure ex storage	Units	kgN/yr	Name	manureNexStoragefarmnr1_ScenarioNr1FarmBalance_1	Value	49770.9733
+Fields
+Description	N fixation	Units	kg N/yr	Name	nFixfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N deposited from atmosphere	Units	kg N/yr	Name	Natmfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N in fertiliser	Units	kg N/yr	Name	nFertfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Manure applied	Units	kgN/yr	Name	manureToFieldNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Gaseous loss fields	Units	kgN/yr	Name	fieldGaseousLossNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Nitrate leaching	Units	kgN/yr	Name	fieldNitrateLeachedNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Harvested mechanically	Units	kgN/yr	Name	NharvestedMechanicallyfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Harvested by grazing	Units	kgN/yr	Name	grazedNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in mineral N in soil	Units	kgN/yr	Name	changeSoilNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in organic N in soil	Units	kgN/yr	Name	changeSoilNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+FarmCBalance
+Description	C fixed from atmosphere	Units	kg C/yr	Name	carbonFromPlantsfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in imported manure	Units	kg C/yr	Name	Cmanimpfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in imported feed	Units	kg C/yr	Name	CPlantProductImportedfarmnr1_ScenarioNr1FarmBalance_1	Value	1332395.8031
+Description	C in bedding	Units	kg C/yr	Name	C_in_importedfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C imported in fertiliser	Units	kg C/yr	Name	ImportedFertiliserCfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in exported milk	Units	kg C/yr	Name	Cmilkfarmnr1_ScenarioNr1FarmBalance_1	Value	100486.5966
+Description	C in exported meat	Units	kg C/yr	Name	Cmeatfarmnr1_ScenarioNr1FarmBalance_1	Value	-1302.6861
+Description	C in mortalities	Units	kg C/yr	Name	Cmortalitiesfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in crop products sold	Units	kg C/yr	Name	CinCropProductsSoldfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in exported manure	Units	kg C/yr	Name	Cmanexpfarmnr1_ScenarioNr1FarmBalance_1	Value	430157.5508
+Description	C in enteric methane emissions	Units	kg C/yr	Name	livestockCH4Cfarmnr1_ScenarioNr1FarmBalance_1	Value	32128.8048
+Description	C in CO2 emitted by livestock	Units	kg C/yr	Name	livestockCO2Cfarmnr1_ScenarioNr1FarmBalance_1	Value	702580.796
+Description	C in CO2 emitted from animal housing	Units	kg C/yr	Name	housingCLossfarmnr1_ScenarioNr1FarmBalance_1	Value	44418.4489
+Description	C in methane emitted by manure	Units	kg C/yr	Name	manurestoreCH4Cfarmnr1_ScenarioNr1FarmBalance_1	Value	13536.5792
+Description	C in CO2 emitted by manure	Units	kg C/yr	Name	manurestoreCO2Cfarmnr1_ScenarioNr1FarmBalance_1	Value	7950.0545
+Description	C in biogas methane	Units	kg C/yr	Name	biogasCH4Cfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in biogas CO2	Units	kg C/yr	Name	biogasCO2Cfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in CO2 lost from stored crop products	Units	kg C/yr	Name	processStorageClossfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in CO2 emitted by the soil	Units	kg C/yr	Name	soilCO2_CEmissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in CH4 emitted by from excreta deposited on soil	Units	kg C/yr	Name	soilCH4_CEmissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C in organic matter leached from the soil	Units	kg C/yr	Name	soilCleachedfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	CO-C from burning crop residues	Units	kg C/yr	Name	burntResidueCOCfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	CO2-C in gases from burning crop residues	Units	kg C/yr	Name	burntResidueCO2Cfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Black carbon in gases from burning crop residues	Units	kg C/yr	Name	burntResidueBlackCfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C lost from fertiliser C	Units	kg C/yr	Name	CinFertiliserCO2farmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in C stored in the soil	Units	kg C/yr	Name	CDeltaSoilfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	C lost to the environment	Units	kg C/yr	Name	CLostfarmnr1_ScenarioNr1FarmBalance_1	Value	800614.6835
+Description	Net C balance (should be about zero)	Units	kg C/yr	Name	Cbalancefarmnr1_ScenarioNr1FarmBalance_1	Value	2439.6583
+FarmNBalance
+Description	N in imported manure	Units	kg N/yr	Name	Nmanimpfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N fixation	Units	kg N/yr	Name	nFixfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N deposited from atmosphere	Units	kg N/yr	Name	Natmfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N in fertiliser	Units	kg N/yr	Name	nFertfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N in bedding	Units	kg N/yr	Name	Nbeddingfarmnr1_ScenarioNr1FarmBalance_1	Value	1576.8
+Description	N in imported crop products	Units	kg N/yr	Name	NPlantProductImportedfarmnr1_ScenarioNr1FarmBalance_1	Value	79763.5325
+Description	N lost from processing/stored crop products	Units	kg N/yr	Name	processStorageNlossfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N sold in crop products	Units	kg N/yr	Name	Nsoldfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N sold in milk	Units	kg N/yr	Name	Nmilkfarmnr1_ScenarioNr1FarmBalance_1	Value	11174.1095
+Description	N exported in meat	Units	kg N/yr	Name	NGrowthfarmnr1_ScenarioNr1FarmBalance_1	Value	-145.9907
+Description	N in mortalities	Units	kg N/yr	Name	Nmortalitiesfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N in exported manure	Units	kg N/yr	Name	Nmanexpfarmnr1_ScenarioNr1FarmBalance_1	Value	49770.9733
+Description	Total amount of N exported	Units	kg N/yr	Name	NExportfarmnr1_ScenarioNr1FarmBalance_1	Value	60799.0922
+Description	N lost in NH3 emission from housing	Units	kg N/yr	Name	housingNH3Lossfarmnr1_ScenarioNr1FarmBalance_1	Value	4646.9428
+Description	N lost in N2 emission from manure storage	Units	kg N/yr	Name	manureN2Emissionfarmnr1_ScenarioNr1FarmBalance_1	Value	1922.6541
+Description	N lost in N2O emission from manure storage	Units	kg N/yr	Name	manureN2OEmissionfarmnr1_ScenarioNr1FarmBalance_1	Value	640.8847
+Description	N lost in NH3 emission from manure storage	Units	kg N/yr	Name	manureNH3Emissionfarmnr1_ScenarioNr1FarmBalance_1	Value	11753.9587
+Description	N lost in NH3 emission from urine deposited in field	Units	kg N/yr	Name	fieldUrineNH3Emissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N lost in runoff from manure storage	Units	kg N/yr	Name	runoffNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Emission of N2 from the field	Units	kg N/yr	Name	fieldN2Emissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Emission of N2O from the field	Units	kg N/yr	Name	fieldN2OEmissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N lost via NH3 emission from fertilisers	Units	kg N/yr	Name	fertNH3NEmissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N lost as NH3 from field-applied manure	Units	kg N/yr	Name	fieldmanureNH3Emissionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N lost via NO3 leaching from soil	Units	kg N/yr	Name	Nleachingfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N lost via leaching of organic N from soil	Units	kg N/yr	Name	organicNLeachedfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N2O in gases from burning crop residues	Units	kg N/yr	Name	burningN2ONfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	NH3 in gases from burning crop residues	Units	kg N/yr	Name	burningNH3Nfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	NOx in gases from burning crop residues	Units	kg N/yr	Name	burningNOxNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N in other gases from burning crop residues	Units	kg N/yr	Name	burningOtherNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in N stored in soil	Units	kg N/yr	Name	NDeltaSoilfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in N stored in mineral form in soil	Units	kg N/yr	Name	NDeltaMineralfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Total N losses from product storage, housing and manure storage	Units	kg N/yr	Name	totalHouseStoreNlossfarmnr1_ScenarioNr1FarmBalance_1	Value	18964.4404
+Description	Total N losses from fields	Units	kg N/yr	Name	totalFieldNlossesfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in N stored in organic and mineral form in soil	Units	kg N/yr	Name	changeAllSoilNstoredfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	totalProcessStorageDMloss	Units		Name	totalProcessStorageDMlossfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N surplus	Units	kg N/yr	Name	Nsurplusfarmnr1_ScenarioNr1FarmBalance_1	Value	18964.4404
+Description	N balance (should be about zero)	Units	kg N/yr	Name	Nbalancefarmnr1_ScenarioNr1FarmBalance_1	Value	-0
+FarmDirectGHG
+Description	Enteric methane emissions	Units	kg CO2 equivalents/yr	Name	entericCH4CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	1165204.6541
+Description	Manure methane emissions	Units	kg CO2 equivalents/yr	Name	manureCH4CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	490926.6072
+Description	Manure N2O emissions	Units	kg CO2 equivalents/yr	Name	manureN2OCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	274939.5399
+Description	Field N2O emissions	Units	kg CO2 equivalents/yr	Name	fieldN2OCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Field excreta CH4 emissions	Units	kg CO2 equivalents/yr	Name	fieldCH4CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Fertiliser and liming CO2 emissions	Units	kg CO2/yr	Name	fieldCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Change in C stored in soil	Units	kg CO2 equivalents/yr	Name	soilCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	-0
+Description	Total direct GHG emissions	Units	kg CO2 equivalents/yr	Name	directGHGEmissionCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	1931070.8012
+Description	Manure C	Units	kg manure CCH4	Name	unitsfarmnr1_ScenarioNr1FarmBalance_1	Value	13536.5792
+Description	livestock	Units	kg Livestock CCH4	Name	unitsfarmnr1_ScenarioNr1FarmBalance_1	Value	32128.8048
+Description	Livestock C	Units	kg Livestock CCH4	Name	unitsfarmnr1_ScenarioNr1FarmBalance_1	Value	32128.8048
+Description	VS1	Units	 Kg VS /day 	Name	VS1farmnr1_ScenarioNr1FarmBalance_1	Value	0
+FarmIndirectGHG
+Description	Housing NH3 emissions	Units	kg CO2 equivalents/yr	Name	housingNH3CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	19935.3848
+Description	Manure storage NH3 emissions	Units	kg CO2 equivalents/yr	Name	manurestoreNH3CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	50424.4827
+Description	NH3 emissions from field-applied manure	Units	kg CO2 equivalents/yr	Name	fieldmanureNH3CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	NH3 emissions from fertilisers	Units	kg CO2 equivalents/yr	Name	fieldfertNH3CO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	N2O emissions resulting from leaching of N	Units	kg CO2 equivalents/yr	Name	leachedNCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	Total indirect emissions	Units	kg CO2 equivalents/yr	Name	indirectGHGCO2Eqfarmnr1_ScenarioNr1FarmBalance_1	Value	70359.8675
+Indicators
+Description	Total farm milk production	Units	kg/yr	Name	FarmMilkProductionfarmnr1_ScenarioNr1FarmBalance_1	Value	2009731.9322
+Description	Total farm meat production	Units	tonnes liveweight/yr	Name	FarmMeatProductionfarmnr1_ScenarioNr1FarmBalance_1	Value	-5.615
+Description	Farm milk production per head	Units	kg/yr	Name	FarmMilkProductionPerHeadfarmnr1_ScenarioNr1FarmBalance_1	Value	5742.0912
+Description	Milk production per unit area	Units	kg/ha/yr	Name	MilkProductionPerUnitAreafarmnr1_ScenarioNr1FarmBalance_1	Value	∞
+Description	Meat production per unit area	Units	kg/ha/yr	Name	MeatProductionPerUnitAreafarmnr1_ScenarioNr1FarmBalance_1	Value	-∞
+Description	LivestockDMintake	Units	kg DM/yr	Name	LivestockDMintakefarmnr1_ScenarioNr1FarmBalance_1	Value	2611.0055
+Description	farmConcentrateDM	Units	tonnes DM/yr	Name	farmConcentrateDMfarmnr1_ScenarioNr1FarmBalance_1	Value	1496.3795
+Description	farmGrazedDM	Units	tonnes/yr	Name	farmGrazedDMfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	farmUnutilisedGrazableDM	Units	tonnes DM/yr	Name	farmUnutilisedGrazableDMfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	farmUnutilisedGrazableDMPercent	Units	Percent	Name	farmUnutilisedGrazableDMPercentfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	farmDMproduction	Units	tonnes DM/yr	Name	farmDMproductionfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	farmUtilisedDM	Units	tonnes/yr	Name	farmUtilisedDMfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	FarmHarvestedDM	Units	tonnes/yr	Name	FarmHarvestedDMfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	roughageDMimported	Units	tonnes/yr	Name	roughageDMimportedfarmnr1_ScenarioNr1FarmBalance_1	Value	1031.2426
+Description	roughageDMExported	Units	tonnes/yr	Name	roughageDMExportedfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+WaterBalance
+Description	precipitation	Units	mm	Name	precipfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	evaporation	Units	mm	Name	evapfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	transpiration	Units	mm	Name	transpirefarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	irrigation	Units	mm	Name	irrigfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	drainage	Units	mm	Name	drainagefarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	MaxPlantAvailWater	Units	mm	Name	MaxPlantAvailWaterfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	Biogas supplementary feedstock	Units	kgN/yr	Name	biogasSupplementaryNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Check
+Description	evaporation	Units	mm	Name	evapfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	transpiration	Units	mm	Name	transpirefarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	irrigation	Units	mm	Name	irrigfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	drainage	Units	mm	Name	drainagefarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	MaxPlantAvailWater	Units	mm	Name	MaxPlantAvailWaterfarmnr1_ScenarioNr1FarmBalance_1	Value	NaN
+Description	Biogas supplementary feedstock	Units	kgN/yr	Name	biogasSupplementaryNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+Description	total farm area	Units	ha	Name	totalFarmAreafarmnr1_ScenarioNr1FarmBalance_1	Value	0
+avgCarbon
+avgN
+Description	Biogas supplementary feedstock	Units	kgN/yr	Name	biogasSupplementaryNfarmnr1_ScenarioNr1FarmBalance_1	Value	0
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock1	Value	Holstein types - dairy
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock1	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock1	Value	1
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock1	Value	650
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock1	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock1	Value	350
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock1	Value	14.5796
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock1	Value	182.8416
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock1	Value	1.1829
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock1	Value	73.4249
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock1	Value	0
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock1	Value	73.4939
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock1	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock1	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock1	Value	397.9409
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock1	Value	612.4288
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock1	Value	175.2656
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock1	Value	1047.9251
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock1	Value	0.8267
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock1	Value	2264.2712
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock1	Value	287.1046
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock1	Value	2.32
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock1	Value	90.5708
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock1	Value	424.1579
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock1	Value	75.2192
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock1	Value	1384.8987
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock1	Value	156.1572
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock1	Value	31.926
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock1	Value	0.26
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock1	Value	0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock1	Value	78.3509
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock1	Value	45.6203
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock1	Value	15.7318
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock1	Value	5742.0912
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock1	Value	5673.9691
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock1	Value	15.5451
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock1	Value	27.3973
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock1_housingRecord1	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock1_housingRecord1	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock1_ManureRecipientI1_ManureRecipientJ3	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	3.338
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	5.6958
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0.1096
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0.1099
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0.2904
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	3.25
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.894
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.892
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi0_housingj0_feedCode785	Value	True
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi0_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi0_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi0_housingj0	Value	319310.0446
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi0_housingj0	Value	31699.797
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi0_housingj0	Value	287610.2476
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi0_housingj0	Value	50280.2724
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi0_housingj0	Value	27422.7978
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi0_housingj0	Value	22857.4747
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi0_housingj0	Value	15967.0965
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi0_housingj0	Value	817.6
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi0_housingj0	Value	6072.7782
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi0_housingj0	Value	3290.7357
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi0_housingj0	Value	3290.7357
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi0_housingj0	Value	46989.5367
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi0_housingj0	Value	-0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	287610.2476
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	9974.9725
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	5858.3172
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	46989.5367
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	24132.062
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	8375.3268
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	1409.6861
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	469.8954
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	229.1986
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	21380.5598
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	229.1986
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi0_housingj0_manureStore1	Value	10254.9083
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	269026.5741
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	2750.3837
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	15124.8699
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	21380.5598
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	229.1986
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock2	Value	Holstein types - Dry period
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock2	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock2	Value	2
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock2	Value	200
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock2	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock2	Value	10
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock2	Value	7.3884
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock2	Value	79.4633
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock2	Value	30.9425
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock2	Value	33.4227
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock2	Value	214.0299
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock2	Value	497.8918
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock2	Value	77.563
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock2	Value	719.873
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock2	Value	0.7575
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock2	Value	1141.7484
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock2	Value	52.1436
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock2	Value	45.6699
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock2	Value	300.717
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock2	Value	20.0623
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock2	Value	723.1556
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock2	Value	51.3842
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock2	Value	5.8437
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock2	Value	29.117
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock2	Value	16.4235
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock2	Value	0
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock2	Value	615.7726
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock2_housingRecord2	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock2_housingRecord2	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock2_ManureRecipientI2_ManureRecipientJ1	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.528
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	1.5534
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0.0299
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0.03
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0.2112
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	3.25
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.894
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.892
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi1_housingj0_feedCode785	Value	True
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi1_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi1_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi1_housingj0	Value	6192.4783
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi1_housingj0	Value	456.6994
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi1_housingj0	Value	5735.7789
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi1_housingj0	Value	535.8582
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi1_housingj0	Value	291.1698
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi1_housingj0	Value	244.6884
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi1_housingj0	Value	164.2349
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi1_housingj0	Value	23.36
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi1_housingj0	Value	57.0935
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi1_housingj0	Value	34.9404
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi1_housingj0	Value	34.9404
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi1_housingj0	Value	500.9178
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi1_housingj0	Value	0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	5735.7789
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	190.3051
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	111.7665
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	500.9178
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	256.2294
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	88.1039
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	15.0275
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	5.0092
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	4.3727
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	229.5636
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	4.3727
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi1_housingj0_manureStore1	Value	108.1406
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	5381.2347
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	52.4725
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	158.8409
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	229.5636
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	4.3727
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock3	Value	Holstein types - heifers
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock3	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock3	Value	2
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock3	Value	200
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock3	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock3	Value	35
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock3	Value	7.3884
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock3	Value	76.4182
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock3	Value	28.4437
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock3	Value	33.455
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock3	Value	227.3592
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock3	Value	493.3698
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock3	Value	176.8199
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock3	Value	902.3771
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock3	Value	0.7232
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock3	Value	1135.617
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock3	Value	46.12
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock3	Value	45.4247
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock3	Value	343.2613
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock3	Value	26.7498
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock3	Value	674.0613
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock3	Value	45.2075
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock3	Value	5.1686
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock3	Value	23.8625
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock3	Value	16.1764
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock3	Value	0
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock3	Value	544.6381
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock3_housingRecord2	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock3_housingRecord2	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock3_ManureRecipientI2_ManureRecipientJ2	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.528
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	Maize germ
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	1.5534
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	244
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.058
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.4333
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.0258
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.45
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.033
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.213
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	12.9533
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	0.7296
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode244	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0.0299
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0.03
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0.2112
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	3.25
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.894
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.892
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi2_housingj0_feedCode785	Value	True
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi2_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi2_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi2_housingj0	Value	23130.297
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi2_housingj0	Value	1589.8638
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi2_housingj0	Value	21540.4332
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi2_housingj0	Value	1658.9288
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi2_housingj0	Value	835.1868
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi2_housingj0	Value	823.742
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi2_housingj0	Value	566.1749
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi2_housingj0	Value	81.76
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi2_housingj0	Value	175.807
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi2_housingj0	Value	100.2224
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi2_housingj0	Value	100.2224
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi2_housingj0	Value	1558.7063
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi2_housingj0	Value	0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	21540.4332
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	742.9479
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	436.3345
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	1558.7063
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	734.9644
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	254.3722
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	46.7612
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	15.5871
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	17.071
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	770.8104
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	17.071
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi2_housingj0_manureStore1	Value	316.7205
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	20156.2989
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	204.8519
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	454.1045
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	770.8104
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	17.071
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock4	Value	Holstein types - heifers
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock4	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock4	Value	2
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock4	Value	200
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock4	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock4	Value	120
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock4	Value	5.276
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock4	Value	58.4203
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock4	Value	16.023
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock4	Value	31.2975
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock4	Value	145.6162
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock4	Value	329.1534
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock4	Value	55.6902
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock4	Value	523.9692
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock4	Value	0.7748
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock4	Value	818.6454
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock4	Value	27.7889
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock4	Value	32.7458
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock4	Value	199.4044
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock4	Value	14.3263
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock4	Value	544.38
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock4	Value	40.5007
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock4	Value	3.1143
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock4	Value	26.6779
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock4	Value	10.7085
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock4	Value	0
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock4	Value	328.1641
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock4_housingRecord2	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock4_housingRecord2	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock4_ManureRecipientI2_ManureRecipientJ2	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.54
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	1.056
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0.015
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0.015
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0.15
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	2.64
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.43
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.43
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi3_housingj0_feedCode785	Value	True
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi3_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi3_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi3_housingj0	Value	56293.3022
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi3_housingj0	Value	3929.4979
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi3_housingj0	Value	52363.8043
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi3_housingj0	Value	5306.7
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi3_housingj0	Value	3201.3465
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi3_housingj0	Value	2105.3535
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi3_housingj0	Value	1285.0242
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi3_housingj0	Value	280.32
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi3_housingj0	Value	540.0093
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi3_housingj0	Value	384.1616
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi3_housingj0	Value	384.1616
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi3_housingj0	Value	4922.5384
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi3_housingj0	Value	0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	52363.8043
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	1536.9847
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	902.6736
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	4922.5384
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	2817.1849
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	956.0092
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	147.6762
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	49.2254
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	35.3159
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	1990.2249
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	35.3159
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi3_housingj0_manureStore1	Value	1152.9108
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	49500.3556
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	423.7904
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	1744.0869
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	1990.2249
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	35.3159
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock5	Value	Holstein types - young bulls
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock5	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock5	Value	3
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock5	Value	649.6699
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock5	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock5	Value	100
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock5	Value	7.3884
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock5	Value	79.4633
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock5	Value	6.3766
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock5	Value	70.7419
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock5	Value	214.0299
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock5	Value	497.8918
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock5	Value	77.563
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock5	Value	719.873
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock5	Value	0.7575
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock5	Value	1141.7484
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock5	Value	-27.9489
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock5	Value	45.6699
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock5	Value	300.717
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock5	Value	20.0623
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock5	Value	803.2481
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock5	Value	51.3842
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock5	Value	-3.1322
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock5	Value	-0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock5	Value	38.0929
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock5	Value	16.4235
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock5	Value	0
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock5	Value	-330.0534
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock5_housingRecord3	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock5_housingRecord3	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock5_ManureRecipientI3_ManureRecipientJ3	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.528
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	1.5534
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0.0299
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0.03
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0.2112
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	3.25
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.894
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.892
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi4_housingj0_feedCode785	Value	True
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi4_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi4_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi4_housingj0	Value	61924.7828
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi4_housingj0	Value	4566.9938
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi4_housingj0	Value	57357.789
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi4_housingj0	Value	6256.1707
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi4_housingj0	Value	3809.2866
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi4_housingj0	Value	2446.8842
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi4_housingj0	Value	1642.3492
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi4_housingj0	Value	233.6
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi4_housingj0	Value	570.935
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi4_housingj0	Value	457.1144
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi4_housingj0	Value	457.1144
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi4_housingj0	Value	5799.0563
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi4_housingj0	Value	0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	57357.789
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	1903.0514
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	1117.6651
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	5799.0563
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	3352.1722
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	1141.6989
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	173.9717
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	57.9906
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	43.7271
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	2295.6356
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	43.7271
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi4_housingj0_manureStore1	Value	1373.6612
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	53812.3471
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	524.7254
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	2086.0325
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	2295.6356
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	43.7271
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock6	Value	Holstein types - bulls
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock6	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock6	Value	2
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock6	Value	200
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock6	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock6	Value	20
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock6	Value	14.3392
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock6	Value	165.7847
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock6	Value	107.3177
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock6	Value	41.3696
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock6	Value	294.0425
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock6	Value	603.1432
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock6	Value	165.25
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock6	Value	1050.4801
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock6	Value	0.8235
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock6	Value	2272.0426
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock6	Value	214.8106
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock6	Value	90.8817
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock6	Value	616.9534
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock6	Value	38.9363
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock6	Value	1310.4605
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock6	Value	152.5043
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock6	Value	24.0736
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock6	Value	83.9681
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock6	Value	44.4626
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock6	Value	0
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock6	Value	2536.7339
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock6_housingRecord3	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock6_housingRecord3	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock6_ManureRecipientI3_ManureRecipientJ3	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	3.388
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	5.6958
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0.1096
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0.1099
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	3.25
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.894
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.892
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi5_housingj0_feedCode785	Value	True
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi5_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi5_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi5_housingj0	Value	22125.6865
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi5_housingj0	Value	1817.6341
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi5_housingj0	Value	20308.0524
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi5_housingj0	Value	2954.2327
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi5_housingj0	Value	1679.3628
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi5_housingj0	Value	1274.8699
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi5_housingj0	Value	889.2514
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi5_housingj0	Value	46.72
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi5_housingj0	Value	338.8985
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi5_housingj0	Value	201.5235
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi5_housingj0	Value	201.5235
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi5_housingj0	Value	2752.7092
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi5_housingj0	Value	0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	20308.0524
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	580.4638
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	340.9073
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	2752.7092
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	1477.8393
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	505.6886
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	82.5813
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	27.5271
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	13.3375
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	1206.9819
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	13.3375
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi5_housingj0_manureStore1	Value	615.797
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	19226.631
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	160.0504
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	916.5927
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	1206.9819
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	13.3375
+LiveStock
+Description	Name	Units	-	Name	nameLiveStockfarmnr1_ScenarioNr1_livestock7	Value	Holstein - calves
+Description	Species identifier	Units	-	Name	speciesGroupfarmnr1_ScenarioNr1_livestock7	Value	1
+Description	Livestock type	Units		Name	LivestockTypefarmnr1_ScenarioNr1_livestock7	Value	3
+Description	Liveweight	Units	kg	Name	liveweightfarmnr1_ScenarioNr1_livestock7	Value	647.3175
+Description	Is a ruminant	Units	-	Name	isRuminantfarmnr1_ScenarioNr1_livestock7	Value	True
+Description	Annual average number of animals	Units	-	Name	avgNumberOfAnimalfarmnr1_ScenarioNr1_livestock7	Value	40
+Description	Intake of DM	Units	kg/day	Name	DMintakefarmnr1_ScenarioNr1_livestock7	Value	1.4833
+Description	Intake of energy	Units	MJ/day	Name	energyIntakefarmnr1_ScenarioNr1_livestock7	Value	16.0977
+Description	Energy used for growth	Units	MJ/day	Name	energyUseForGrowthfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Energy used for milk production	Units	MJ/day	Name	energyUseForMilkfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Energy supplied by remobilisation	Units	MJ/day	Name	energyFromRemobilisationfarmnr1_ScenarioNr1_livestock7	Value	51.8267
+Description	Energy used for maintenance	Units	MJ/day	Name	energyUseForMaintenancefarmnr1_ScenarioNr1_livestock7	Value	64.8659
+Description	Maintenance energy deficit	Units	MJ/day	Name	maintenanceEnergyDeficitfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Growth energy deficit	Units	MJ/day	Name	growthEnergyDeficitfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Ash in diet	Units	kg	Name	diet_ashfarmnr1_ScenarioNr1_livestock7	Value	54.9128
+Description	Fibre in diet	Units	kg	Name	diet_fibrefarmnr1_ScenarioNr1_livestock7	Value	113.247
+Description	Fat in diet	Units	kg	Name	diet_fatfarmnr1_ScenarioNr1_livestock7	Value	16.198
+Description	NDF  in diet	Units	kg	Name	diet_NDFfarmnr1_ScenarioNr1_livestock7	Value	214.5421
+Description	Diet DM digestibility	Units	kg/kg	Name	digestibilityDietfarmnr1_ScenarioNr1_livestock7	Value	0.7657
+Description	Intake of C	Units	kg	Name	Cintakefarmnr1_ScenarioNr1_livestock7	Value	223.7269
+Description	C in milk	Units	kg	Name	milkCfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	C in growth	Units	kg	Name	growthCfarmnr1_ScenarioNr1_livestock7	Value	-227.1578
+Description	C in urine	Units	kg	Name	urineCLiveStockfarmnr1_ScenarioNr1_livestock7	Value	8.9491
+Description	C in faeces	Units	kg	Name	faecalCLiveStockfarmnr1_ScenarioNr1_livestock7	Value	58.3349
+Description	CH4-C emitted	Units	kg	Name	CH4Cfarmnr1_ScenarioNr1_livestock7	Value	4.0277
+Description	CO2-C emitted	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_livestock7	Value	379.573
+Description	Intake of N	Units	kg	Name	Nintakefarmnr1_ScenarioNr1_livestock7	Value	14.2091
+Description	N in milk	Units	kg	Name	milkNfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	N in growth	Units	kg	Name	growthNfarmnr1_ScenarioNr1_livestock7	Value	-25.4573
+Description	N in mortalities	Units	kg	Name	mortalitiesNfarmnr1_ScenarioNr1_livestock7	Value	-0
+Description	N in urine	Units	kg	Name	urineNfarmnr1_ScenarioNr1_livestock7	Value	37.1343
+Description	N in faeces	Units	kg	Name	faecalNfarmnr1_ScenarioNr1_livestock7	Value	2.5321
+Description	Average daily milk production	Units	kg/day	Name	avgDailyProductionMilkfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Average yearly milk production	Units	kg	Name	avgProductionMilkfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Average energy-corrected milk production	Units	kg/day	Name	avgProductionECMfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Average daily energy-corrected milk production	Units	kg/day	Name	avgDailyProductionECMfarmnr1_ScenarioNr1_livestock7	Value	0
+Description	Average weight change	Units	g/day	Name	avgProductionMeatfarmnr1_ScenarioNr1_livestock7	Value	-2682.5438
+housingRecord
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_livestock7_housingRecord4	Value	6
+Description	Proportion of time spent in house	Units	-	Name	propTimefarmnr1_ScenarioNr1_livestock7_housingRecord4	Value	1
+ManureRecipient
+Description	Type of manure store	Units	-	Name	StorageTypefarmnr1_ScenarioNr1_livestock7_ManureRecipientI4_ManureRecipientJ4	Value	3
+Housing
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.1466
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.2805
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0.005
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0.005
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0.0405
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	1.0058
+Description	Feed code	Units	-	Name	feedCodefarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialfarmnr1_ScenarioNr1_housingi6_housingj0_feedCode625	Value	False
+Description	Name	Units	-	Name	Namefarmnr1_ScenarioNr1_housingi6_housingj0	Value	Deep litter, all livestock types
+Description	Type of housing	Units	-	Name	HousingTypefarmnr1_ScenarioNr1_housingi6_housingj0	Value	6
+Description	Total C input to housing	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi6_housingj0	Value	9525.7003
+Description	CO2-C emitted from housing	Units	kg	Name	CO2Cfarmnr1_ScenarioNr1_housingi6_housingj0	Value	357.963
+Description	C sent to manure storage	Units	kg	Name	CtoStoragefarmnr1_ScenarioNr1_housingi6_housingj0	Value	9167.7373
+Description	Total N entering the housing	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi6_housingj0	Value	1743.2509
+Description	TAN entering the housing	Units	kg	Name	NtanInhousefarmnr1_ScenarioNr1_housingi6_housingj0	Value	1485.3735
+Description	Organic N entering the housing	Units	kg	Name	NorgInHousefarmnr1_ScenarioNr1_housingi6_housingj0	Value	257.8775
+Description	Faecal N deposited	Units	kg	Name	faecalNInHouseingfarmnr1_ScenarioNr1_housingi6_housingj0	Value	101.2857
+Description	N added in bedding	Units	kg	Name	Nbeddingfarmnr1_ScenarioNr1_housingi6_housingj0	Value	93.44
+Description	N added in waste feed	Units	kg	Name	NWasteFeedfarmnr1_ScenarioNr1_housingi6_housingj0	Value	63.1517
+Description	NH3-N emitted from housing	Units	kg	Name	NNH3housingfarmnr1_ScenarioNr1_housingi6_housingj0	Value	178.2448
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi6_housingj0	Value	178.2448
+Description	N leaving housing	Units	kg	Name	Noutfarmnr1_ScenarioNr1_housingi6_housingj0	Value	1565.0061
+Description	N budget check	Units	kg	Name	Nbalancefarmnr1_ScenarioNr1_housingi6_housingj0	Value	0
+ManureStore
+Description	Name	Units	-	Name	namefarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	Dunghill without cover, cattle
+Description	ID	Units	-	Name	identityfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	0
+Description	C input	Units	kg	Name	Cinputfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	9167.7373
+Description	CH4-C emitted	Units	kg	Name	CCH4STfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	144.8385
+Description	CO2-C emitted	Units	kg	Name	CCO2STfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	85.0639
+Description	N input	Units	kg	Name	Ninputfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	1565.0061
+Description	TAN input to storage	Units	kg	Name	NTanInstorefarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	1307.1286
+Description	NH3-N emitted	Units	kg	Name	totalNstoreNH3farmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	432.759
+Description	N2-N emitted	Units	kg	Name	totalNstoreN2farmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	46.9502
+Description	N2O-N emitted	Units	kg	Name	totalNstoreN20farmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	15.6501
+Description	Total TAN lost	Units	kg	Name	NTANLostfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	0
+Description	Degradable N ex storage	Units	kg	Name	NDegOrgOutfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	0
+Description	new Humic N created in manure storage	Units	kg	Name	newNHUMfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	3.328
+Description	Labile organic N ex storage	Units	kg	Name	NlabileOrgOutStorefarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	250.2872
+Description	Humic organic N ex storage	Units	kg	Name	NhumicOutstorefarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	3.328
+Description	Humic N in runoff	Units	kg	Name	NRunoffHumfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	0
+Description	TAN in runoff	Units	kg	Name	NrunoffTanfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	0
+Description	Labile organic N in runoff	Units	kg	Name	NRunOffLabileOrgfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	0
+Description	Total N lost	Units	kg	Name	NLostfarmnr1_ScenarioNr1_housingi6_housingj0_manureStore1	Value	495.3592
+manure
+Description	Name	Units	-	Name	name__Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup__Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored__Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM__Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM__Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC__Cattle deep litter, without cover	Value	8897.8989
+Description	Degradable C	Units	kg	Name	degC__Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC__Cattle deep litter, without cover	Value	39.9361
+Description	TAN	Units	kg	Name	TAN__Cattle deep litter, without cover	Value	816.0316
+Description	Organic N	Units	kg	Name	labileOrganicN__Cattle deep litter, without cover	Value	250.2872
+Description	humic N	Units	kg	Name	humicN__Cattle deep litter, without cover	Value	3.328
+theManureExchangeClass
+producedManure
+manure
+Description	Name	Units	-	Name	name_Produced_Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup_Produced_Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored_Produced_Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM_Produced_Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM_Produced_Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM_Produced_Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC_Produced_Cattle deep litter, without cover	Value	426001.3404
+Description	Degradable C	Units	kg	Name	degC_Produced_Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC_Produced_Cattle deep litter, without cover	Value	4156.2104
+Description	TAN	Units	kg	Name	TAN_Produced_Cattle deep litter, without cover	Value	21300.5591
+Description	Organic N	Units	kg	Name	labileOrganicN_Produced_Cattle deep litter, without cover	Value	28124.0634
+Description	humic N	Units	kg	Name	humicN_Produced_Cattle deep litter, without cover	Value	346.3509
+exportedManure
+manure
+Description	Name	Units	-	Name	name_Exported_Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup_Exported_Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored_Exported_Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM_Exported_Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM_Exported_Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM_Exported_Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC_Exported_Cattle deep litter, without cover	Value	426001.3404
+Description	Degradable C	Units	kg	Name	degC_Exported_Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC_Exported_Cattle deep litter, without cover	Value	4156.2104
+Description	TAN	Units	kg	Name	TAN_Exported_Cattle deep litter, without cover	Value	21300.5591
+Description	Organic N	Units	kg	Name	labileOrganicN_Exported_Cattle deep litter, without cover	Value	28124.0634
+Description	humic N	Units	kg	Name	humicN_Exported_Cattle deep litter, without cover	Value	346.3509
+importedManure
+usedManure
+manure
+Description	Name	Units	-	Name	name_Used_Cattle deep litter, without cover	Value	Cattle deep litter, without cover
+Description	Species number	Units	-	Name	speciesGroup_Used_Cattle deep litter, without cover	Value	1
+Description	Storage type	Units	-	Name	typeStored_Used_Cattle deep litter, without cover	Value	3
+Description	Dry matter	Units	kg	Name	DM_Used_Cattle deep litter, without cover	Value	0
+Description	Non-degradable DM	Units	kg	Name	nonDegDM_Used_Cattle deep litter, without cover	Value	0
+Description	Degradable DM	Units	kg	Name	degDM_Used_Cattle deep litter, without cover	Value	0
+Description	Non-degradable C	Units	kg	Name	nonDegC_Used_Cattle deep litter, without cover	Value	0
+Description	Degradable C	Units	kg	Name	degC_Used_Cattle deep litter, without cover	Value	0
+Description	Humic C	Units	kg	Name	humicC_Used_Cattle deep litter, without cover	Value	0
+Description	TAN	Units	kg	Name	TAN_Used_Cattle deep litter, without cover	Value	0
+Description	Organic N	Units	kg	Name	labileOrganicN_Used_Cattle deep litter, without cover	Value	0
+Description	humic N	Units	kg	Name	humicN_Used_Cattle deep litter, without cover	Value	0
+FeedAndProductsUsed
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode155	Value	553503.52
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode244	Value	Maize germ
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode244	Value	22049.65
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode244	Value	244
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode244	Value	0.058
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode244	Value	0.4333
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode244	Value	0.0258
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode244	Value	0.45
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode244	Value	0.033
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode244	Value	0.213
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode244	Value	12.9533
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode244	Value	0.7297
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode244	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode244	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode339	Value	987421.9278
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode593	Value	807278.6111
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode625	Value	223964
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode785	Value	207230.7778
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode785	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode927	Value	19008.2461
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode928	Value	19063.1032
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode929	Value	61597.4
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameUsedfeedCode999	Value	default beddding
+Description	Amount	Units	kg DM	Name	amountUsedfeedCode999	Value	246375
+Description	Feed code	Units	-	Name	feedCodeUsedfeedCode999	Value	999
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concUsedfeedCode999	Value	0
+Description	C concentration	Units	kg/kg DM	Name	C_concUsedfeedCode999	Value	0.4
+Description	N concentration	Units	kg/kg DM	Name	N_concUsedfeedCode999	Value	0.0064
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concUsedfeedCode999	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concUsedfeedCode999	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concUsedfeedCode999	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concUsedfeedCode999	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityUsedfeedCode999	Value	0
+Description	Fed at pasture	Units	-	Name	isGrazedUsedfeedCode999	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialUsedfeedCode999	Value	True
+FeedAndProductsProduced
+FeedAndProductTradeBalance
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode155	Value	Soyabean meal
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode155	Value	-553503.52
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode155	Value	155
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode155	Value	0.0743
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode155	Value	0.4258
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode155	Value	0.0786
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode155	Value	0.14
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode155	Value	0.072
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode155	Value	0.032
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode155	Value	14.4603
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode155	Value	0.908
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode155	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode155	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode244	Value	Maize germ
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode244	Value	-22049.65
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode244	Value	244
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode244	Value	0.058
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode244	Value	0.4333
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode244	Value	0.0258
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode244	Value	0.45
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode244	Value	0.033
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode244	Value	0.213
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode244	Value	12.9533
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode244	Value	0.7296
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode244	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode244	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode339	Value	Maize Grain
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode339	Value	-987421.9278
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode339	Value	339
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode339	Value	0.014
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode339	Value	0.4536
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode339	Value	0.015
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode339	Value	0.122
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode339	Value	0.025
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode339	Value	0.041
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode339	Value	15.147
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode339	Value	0.885
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode339	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode339	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode593	Value	Maize - silage, middle fodder quality
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode593	Value	-807278.6111
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode593	Value	593
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode593	Value	0.039
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode593	Value	0.4421
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode593	Value	0.0128
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode593	Value	0.38
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode593	Value	0.197
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode593	Value	0.022
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode593	Value	10.5681
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode593	Value	0.755
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode593	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode593	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode625	Value	Clover hay, high fodder quality
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode625	Value	-223964
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode625	Value	625
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode625	Value	0.085
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode625	Value	0.4209
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode625	Value	0.0211
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode625	Value	0.53
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode625	Value	0.287
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode625	Value	0.024
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode625	Value	9.6742
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode625	Value	0.7
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode625	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode625	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode785	Value	Oat - straw
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode785	Value	-207230.7778
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode785	Value	785
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode785	Value	0.06
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode785	Value	0.4324
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode785	Value	0.0059
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode785	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode785	Value	0.414
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode785	Value	0.02
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode785	Value	5.9459
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode785	Value	0.44
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode785	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode785	Value	True
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode927	Value	Sodium Chloride
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode927	Value	-19008.2461
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode927	Value	927
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode927	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode927	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode927	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode927	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode927	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode927	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode927	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode927	Value	0.996
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode927	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode927	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode928	Value	Calcium carbonate 
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode928	Value	-19063.1032
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode928	Value	928
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode928	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode928	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode928	Value	0
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode928	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode928	Value	0
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode928	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode928	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode928	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode928	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode928	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode929	Value	Regulator 
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode929	Value	-61597.4
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode929	Value	929
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode929	Value	0.993
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode929	Value	0
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode929	Value	0.048
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode929	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode929	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode929	Value	0.1
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode929	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode929	Value	0.999
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode929	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode929	Value	False
+FeedItem
+Description	Name	Units	-	Name	nameBalancefeedCode999	Value	default beddding
+Description	Amount	Units	kg DM	Name	amountBalancefeedCode999	Value	-246375
+Description	Feed code	Units	-	Name	feedCodeBalancefeedCode999	Value	999
+Description	Ash concentration	Units	kg/kg DM	Name	ash_concBalancefeedCode999	Value	0
+Description	C concentration	Units	kg/kg DM	Name	C_concBalancefeedCode999	Value	0.4
+Description	N concentration	Units	kg/kg DM	Name	N_concBalancefeedCode999	Value	0.0064
+Description	NDF concentration	Units	kg/kg DM	Name	NDF_concBalancefeedCode999	Value	0
+Description	Fibre concentration	Units	kg/kg DM	Name	fibre_concBalancefeedCode999	Value	0.1
+Description	Fat concentration	Units	kg/kg DM	Name	fat_concBalancefeedCode999	Value	0
+Description	Energy concentration	Units	ME/kg DM	Name	energy_concBalancefeedCode999	Value	0
+Description	DM digestibility	Units	kg/kg DM	Name	DMdigestibilityBalancefeedCode999	Value	0
+Description	Fed at pasture	Units	-	Name	isGrazedBalancefeedCode999	Value	False
+Description	Can be used for bedding	Units	-	Name	beddingMaterialBalancefeedCode999	Value	True
+FeedAndProductsPotential
+FeedAndProductsField
+allUnutilisedGrazableFeed
+ExpectedYield
