@@ -1,0 +1,243 @@
+EntericFERM	 ENTERIC FERM 	0.06
+Carbon of methane	 none 	92.74325336927222
+EntericFERM	 ENTERIC FERM 	0.06
+Enteric methane	 none 	123.65767115902963
+grossEnergyIntake	 kg 	115004.154375
+ash_conc	 kg 	0.08009494949494948
+CALCULATE	 VS 	81862.10896936871
+EntericFERM	 ENTERIC FERM 	0.03
+Carbon of methane	 none 	10.842447978436658
+EntericFERM	 ENTERIC FERM 	0.03
+Enteric methane	 none 	14.45659730458221
+grossEnergyIntake	 kg 	26889.86025
+ash_conc	 kg 	0.054186952166291005
+CALCULATE	 VS 	1595.8980679321196
+EntericFERM	 ENTERIC FERM 	0.03
+Carbon of methane	 none 	15.865871159029652
+EntericFERM	 ENTERIC FERM 	0.03
+Enteric methane	 none 	21.154494878706203
+grossEnergyIntake	 kg 	39348.22275
+ash_conc	 kg 	0.043460294369330826
+CALCULATE	 VS 	10641.05870720791
+EntericFERM	 ENTERIC FERM 	0.03
+Carbon of methane	 none 	9.541788679245283
+EntericFERM	 ENTERIC FERM 	0.03
+Enteric methane	 none 	12.722384905660377
+grossEnergyIntake	 kg 	23664.1545
+ash_conc	 kg 	0.05791263517359134
+CALCULATE	 VS 	6538.014571942444
+EntericFERM	 ENTERIC FERM 	0.03
+Carbon of methane	 none 	2.101691644204851
+EntericFERM	 ENTERIC FERM 	0.03
+Enteric methane	 none 	2.8022555256064683
+grossEnergyIntake	 kg 	5212.309499999999
+ash_conc	 kg 	0.08767441860465117
+CALCULATE	 VS 	370.6067268872092
+theManure.GetdegC	 Kg 	25709.477697298415
+theManure.GetnondegC	 kg 	31437.04103638932
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	2566.868288843525
+VSnew	 Kg 	81862.10896936871
+MCF	 Kg 	0.26
+Bo	 Kg 	0.24
+theManure.GetdegC	 Kg 	931.3940025399871
+theManure.GetnondegC	 kg 	603.3301585044579
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	50.040979818079535
+VSnew	 Kg 	1595.8980679321196
+MCF	 Kg 	0.26
+Bo	 Kg 	0.24
+theManure.GetdegC	 Kg 	5346.96318450925
+theManure.GetnondegC	 kg 	3822.011384770756
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	333.66103682321125
+VSnew	 Kg 	10641.05870720791
+MCF	 Kg 	0.26
+Bo	 Kg 	0.24
+theManure.GetdegC	 Kg 	4343.506744966015
+theManure.GetnondegC	 kg 	2347.8811144228744
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	205.00598491782722
+VSnew	 Kg 	6538.014571942444
+MCF	 Kg 	0.26
+Bo	 Kg 	0.24
+theManure.GetdegC	 Kg 	988.2285494711317
+theManure.GetnondegC	 kg 	230.2677478288682
+theManure.GethumicC	 kg 	0
+Concentration of carbon in organic matter	 none 	0.46
+CCH4STnew	 Kg 	11.620744528275331
+VSnew	 Kg 	370.6067268872092
+MCF	 Kg 	0.26
+Bo	 Kg 	0.24
+Farm and scenario		inputFiles\DK\Dairy\farm_2_1.xml
+C fixed from atmosphere	kg C/ha/yr	4905.866264634316
+C in imported feed	kg C/ha/yr	1906.8666981544766
+C in imported bedding	kg C/ha/yr	0
+C in fertiliser	kg C/ha/yr	58.349514563106794
+Total_C_input	kg C/ha/yr	6871.082477351899
+C in exported milk	kg C/ha/yr	126.91073432483931
+C in exported meat	kg C/ha/yr	7.740509235340862
+C in mortalities	kg C/ha/yr	-0.06572650127375033
+C in crop products sold	kg C/ha/yr	2651.3181158060597
+C in exported manure	kg C/ha/yr	686.7262596102752
+Change in C stored in the soil	kg C/ha/yr	-281.92337602538345
+Total_C_output	kg C/ha/yr	3472.695618976515
+C in CO2 emitted by the soil	kg C/ha/yr	3293.4215933440923
+C in process storage losses	kg C/ha/yr	107.34263792052289
+C in grazed herbage	kg C/ha/yr	0
+C in pasture-fed feed	kg C/ha/yr	0
+C in crop products harvested	kg C/ha/yr	2758.6607537265813
+C in feed waste	kg C/ha/yr	176.66783486399135
+C in excreta deposited in housing	kg C/ha/yr	14.183390536137859
+C in CO2 lost from housing	kg C/ha/yr	63.600420551036905
+C in manure sent to storage	kg C/ha/yr	735.5349671912725
+C in CO2 emission from storage	kg C/ha/yr	14.987765524429888
+C in CH4 emission from storage	kg C/ha/yr	25.519708865921164
+C in runoff from storage	kg C/ha/yr	0
+C in biogas CO2	kg C/ha/yr	0
+C in biogas CH4	kg C/ha/yr	0
+C in burnt residue CO	kg C/ha/yr	0
+C in burnt residue CO2	kg C/ha/yr	0
+C in burnt residue black C	kg C/ha/yr	0
+C in livestock CH4	kg C/ha/yr	50.2964320927433
+C in livestock CO2	kg C/ha/yr	922.8493612605176
+C in biogas supplementary feedstock	kg C/ha/yr	0
+C in feed fed in housing	kg C/ha/yr	0.1299145241747573
+C in bedding used in housing	kg C/ha/yr	0
+C in soil CH4 emission	kg C/ha/yr	0
+C lost from fertiliser C	kg C/yr	58.349514563106794
+C in excreta deposited on fields	kg C/ha/yr	0
+Change in soil C	kg C/ha/yr	-281.92337602538345
+Total C emitted	kg C/ha/yr	4536.3674341223705
+N in imported manure	kg N/yr	130.7242718446606
+N fixation	kg N/ha/yr	0
+N deposited from atmosphere	kg N/ha/yr	15
+N in fertiliser	kg N/ha/yr	136.80582524271844
+N in imported crop products	kg N/ha/yr	85.29053048371085
+N in biogas supplementary feedstock	kg N/ha/yr	0
+Total N input	kg N/ha/yr	367.8206275710899
+N sold in crop products	kg N/ha/yr	106.29151343976586
+N sold in milk	kg N/ha/yr	14.112473656922129
+N exported in meat	kg N/ha/yr	0.8674708625813035
+N in mortalities	kg N/ha/yr	-0.0073659010048168485
+N in exported manure	kg N/ha/yr	54.89374498911845
+Total amount of N exported	kg N/ha/yr	176.1578370473829
+N lost in NH3 emission from housing	kg N/ha/yr	3.4762427403008638
+N lost in N2 emission from manure storage	kg N/ha/yr	2.0052512737473425
+N lost in N2O emission from manure storage	kg N/ha/yr	0.6684170912491141
+N lost in NH3 emission from manure storage	kg N/ha/yr	9.274295770796513
+N lost in runoff from manure storage	kg N/ha/yr	0
+N lost as N2 from the field	kg N/ha/yr	26.549574504229856
+N lost as N2O from the field	kg N/ha/yr	3.5399432672306492
+N lost as NH3 emission from fertilisers	kg N/ha/yr	20.260679611650485
+N lost as NH3 from field-applied manure	kg N/ha/yr	9.410616334098178
+N lost as NO3 leaching from soil	kg N/ha/yr	130.91502534814092
+N lost from processing/stored crop products	kg N/ha/yr	6.86028285344676
+N lost in NH3 emission from urine deposited in field	kg N/ha/yr	0
+N lost as N2O in gases from burning crop residues	kg N/ha/yr	0
+N lost as NH3 in gases from burning crop residues	kg N/ha/yr	0
+N lost as NOx in gases from burning crop residues	kg N/ha/yr	0
+N lost in other gases from burning crop residues	kg N/ha/yr	0
+Change in N stored in soil	kg N/ha/yr	-24.552716991748838
+Total_N_lost	kg N/ha/yr	212.96032879489067
+N in grazed feed	kg N/ha/yr	0
+N fed in housing	kg N/ha/yr	74.7427652023301
+N excreted in field	kg N/ha/yr	0
+N excreted in housing	kg N/ha/yr	59.77018658383148
+N input to storage in waste feed	kg N/ha/yr	8.304751689147789
+N input to storage from housing	kg N/ha/yr	66.8417091249114
+N ex storage	kg N/ha/yr	54.89374498911843
+N applied in manure to fields	kg N/ha/yr	130.7242718446606
+N taken up by crops	kg N/ha/yr	189.725024713508
+N input to soil in crop residues	kg N/ha/yr	76.57322842029542
+N removed in crop products harvested	kg N/ha/yr	113.1517962932124
+N in bedding	kg N/ha/yr	2.2430135922330097
+N in imported bedding	kg N/ha/yr	2.2430135922330097
+N in pasture-fed feed	kg N/ha/yr	0
+		0
+		0
+Enteric methane emissions	kg CO2 equivalents/yr	187880.6455347062
+Manure methane emissions	kg CO2 equivalents/yr	95328.02181168631
+Manure N2O emissions	kg CO2 equivalents/yr	29535.3460110246
+Field N2O emissions	kg CO2 equivalents/yr	156419.47314912072
+fieldCH4CO2Eq	kg CO2 equivalents/yr	0
+fieldCO2	kg CO2 equivalents/yr	18030
+Change in C stored in soil	kg CO2 equivalents/yr	106482.74104816334
+Total direct GHG emissions	kg CO2 equivalents/yr	593676.2275547013
+Total direct GHG emissions no soil seq	kg CO2 equivalents/yr	487193.4865065379
+Manure CCH4	kg manure CCH4	2628.53001318988
+Livestock CCH4	kg Livestock CCH4	5180.53250555256
+Livestock CCH4	kg Livestock CCH4	5180.53250555256
+VS1	 Kg VS /day 	0
+Housing NH3 emissions	kg CO2 equivalents/yr	1536.0473796567426
+Manure storage NH3 emissions	kg CO2 equivalents/yr	4098.033072241856
+NH3 emissions from field-applied manure	kg CO2 equivalents/yr	4158.269039547961
+NH3 emissions from fertilisers	kg CO2 equivalents/yr	8952.586500000001
+N2O emissions resulting from leaching of N	kg CO2 equivalents/yr	64789.11292065298
+Total indirect emissions	kg CO2 equivalents/yr	83534.04891209953
+		0
+		0
+Agricultural area	 ha 	103
+Number of dairy ruminants	 	50
+Number of other ruminants	 	48.900000000000006
+Number of non-ruminants	 	0
+Imported concentrate feed	t dry matter/yr	45.607407
+Total farm milk production	kg/yr	261436.11270916896
+Total farm meat production	kg liveweight/yr	3407.338886245312
+Farm milk production per head	kg/yr	5228.722254183379
+Milk production per unit area	kg/ha/yr	2538.214686496786
+Holstein types - dairy	kg DM/day	17.0775
+dailyEnergyIntake	 Kg 	183.4240878558
+Holstein types - dairy	kg DM/day (2019)	23.615
+Holstein types - dairy	number	50
+grossEnergyIntake	 kg 	115004.154375
+ash_conc	 kg 	0.08009494949494948
+CALCULATE	 VS 	81862.10896936871
+Holstein types - dairy	VS	81862.10896936871
+Holstein types - dairy	DIG	0.75446933099107
+Holstein types - dairy	ash	499.2548475
+Holstein types - heifers	kg DM/day	3.9930000000000003
+dailyEnergyIntake	 Kg 	44.0031722076
+Holstein types - heifers	kg DM/day (2019)	0
+Holstein types - heifers	number	4
+grossEnergyIntake	 kg 	26889.86025
+ash_conc	 kg 	0.054186952166291005
+CALCULATE	 VS 	1595.8980679321196
+Holstein types - heifers	VS	1595.8980679321196
+Holstein types - heifers	DIG	0.7505672426746806
+Holstein types - heifers	ash	78.9745025
+Holstein types - heifers	kg DM/day	5.843000000000001
+dailyEnergyIntake	 Kg 	64.91336052060001
+Holstein types - heifers	kg DM/day (2019)	0
+Holstein types - heifers	number	19.2
+grossEnergyIntake	 kg 	39348.22275
+ash_conc	 kg 	0.043460294369330826
+CALCULATE	 VS 	10641.05870720791
+Holstein types - heifers	VS	10641.05870720791
+Holstein types - heifers	DIG	0.7683236351189455
+Holstein types - heifers	ash	92.68755250000001
+Holstein types - heifers	kg DM/day	3.5140000000000002
+dailyEnergyIntake	 Kg 	41.83870737960001
+Holstein types - heifers	kg DM/day (2019)	0
+Holstein types - heifers	number	19
+grossEnergyIntake	 kg 	23664.1545
+ash_conc	 kg 	0.05791263517359134
+CALCULATE	 VS 	6538.014571942444
+Holstein types - heifers	VS	6538.014571942444
+Holstein types - heifers	DIG	0.755221969265794
+Holstein types - heifers	ash	74.279325
+Holstein - calves	kg DM/day	0.774
+Holstein - calves	kg DM/day (Growing)	7.993172831524176
+dailyenergyIntake	 Kg 	8.357206719600002
+Holstein - calves	kg DM/day (Calves)	7.024449860926735
+Holstein - calves	number	6.7
+grossEnergyIntake	 kg 	5212.309499999999
+ash_conc	 kg 	0.08767441860465117
+CALCULATE	 VS 	370.6067268872092
+Holstein - calves	VS	370.6067268872092
+Holstein - calves	DIG	0.8253875968992248
+Holstein - calves	ash	24.768900000000002
